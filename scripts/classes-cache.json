@@ -220,7 +220,7 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46675?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-46746",
+      "id": "anc-46745",
       "name": "Level 5",
       "category": "aquatics",
       "location": "Balboa Swimming Pool",
@@ -237,7 +237,7 @@
       "desc": "This class focuses on helping participants refine their performance of all six swimming strokes (front crawl, back crawl, butterfly, breaststroke, elementary backstroke, and sidestroke). Participants perform these strokes with increased proficiency and can swim them for greater distances. Participants also learn to perform flip turns on the front and back. Prerequisite: Successful completion of Level 4.",
       "lat": 37.726134,
       "lng": -122.443381,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46746?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46745?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45297",
@@ -813,26 +813,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45248?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45249",
-      "name": "Aquatics - Preschool Swim",
-      "category": "aquatics",
-      "location": "Hamilton Swimming Pool",
-      "when": "Sat · 9:45 AM - 10:15 AM",
-      "dropIn": false,
-      "cost": "$87.97",
-      "ages": "Age at least 3 yrs but less than 6 yrs",
-      "minAge": 3,
-      "maxAge": 5,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-09",
-      "end": "2027-02-27",
-      "desc": "This level continues to focus on building more comfort and enjoyment in the water using songs, games and play. While introducing more structured play in the areas of bobbing, breath control, floating, gliding and kicking on front and back, in addition to arm rotations and other elementary skills. Children ages 3 and under are required to wear swim diapers while in the pool. The ratio is 1 adult per child. Swim classes are limited to one class per person per session.",
-      "lat": 37.784566,
-      "lng": -122.435086,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45249?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45295",
       "name": "Aquatics - Preschool Swim",
       "category": "aquatics",
@@ -851,6 +831,26 @@
       "lat": 37.784566,
       "lng": -122.435086,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45295?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45249",
+      "name": "Aquatics - Preschool Swim",
+      "category": "aquatics",
+      "location": "Hamilton Swimming Pool",
+      "when": "Sat · 9:45 AM - 10:15 AM",
+      "dropIn": false,
+      "cost": "$87.97",
+      "ages": "Age at least 3 yrs but less than 6 yrs",
+      "minAge": 3,
+      "maxAge": 5,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-09",
+      "end": "2027-02-27",
+      "desc": "This level continues to focus on building more comfort and enjoyment in the water using songs, games and play. While introducing more structured play in the areas of bobbing, breath control, floating, gliding and kicking on front and back, in addition to arm rotations and other elementary skills. Children ages 3 and under are required to wear swim diapers while in the pool. The ratio is 1 adult per child. Swim classes are limited to one class per person per session.",
+      "lat": 37.784566,
+      "lng": -122.435086,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45249?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-46750",
@@ -888,10 +888,10 @@
       "spots": 4,
       "unlimited": false,
       "start": "2027-01-23",
+      "end": "2027-02-20",
       "instructor": "James Comfort",
       "desc": "Discover San Francisco's southeastern waterfront with a self-guided tandem kayaking experience at India Basin Waterfront Park. One registration includes one tandem kayak and may be used by either one participant paddling solo or two participants paddling together. Bring a friend, family member, or partner, or enjoy the experience on your own as you paddle at your own pace and take in the views and natural surroundings of the India Basin waterfront area. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time.",
-      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour-of-india-basin/45491?locale=en-US",
-      "end": "2027-02-20"
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45491?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45492",
@@ -909,31 +909,10 @@
       "spots": 3,
       "unlimited": false,
       "start": "2027-01-23",
+      "end": "2027-02-20",
       "instructor": "James Comfort",
       "desc": "Discover San Francisco's southeastern waterfront with a self-guided tandem kayaking experience at India Basin Waterfront Park. One registration includes one tandem kayak and may be used by either one participant paddling solo or two participants paddling together. Bring a friend, family member, or partner, or enjoy the experience on your own as you paddle at your own pace and take in the views and natural surroundings of the India Basin waterfront area. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time.",
-      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour-of-india-basin/45492?locale=en-US",
-      "end": "2027-02-20"
-    },
-    {
-      "id": "anc-45493",
-      "name": "Kayaking - Tandem Self Guided Tour of India Basin",
-      "category": "aquatics",
-      "tags": [
-        "nature"
-      ],
-      "location": "India Basin Waterfront Park",
-      "when": "Sat · 10:00 AM - 11:00 AM",
-      "dropIn": false,
-      "cost": "$38.75",
-      "ages": "8 yrs +",
-      "minAge": 8,
-      "spots": 1,
-      "unlimited": false,
-      "start": "2027-03-06",
-      "oneDay": true,
-      "instructor": "James Comfort",
-      "desc": "Discover San Francisco's southeastern waterfront with a self-guided tandem kayaking experience at India Basin Waterfront Park. One registration includes one tandem kayak and may be used by either one participant paddling solo or two participants paddling together. Bring a friend, family member, or partner, or enjoy the experience on your own as you paddle at your own pace and take in the views and natural surroundings of the India Basin waterfront area. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time.",
-      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour-of-india-basin/45493?locale=en-US"
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45492?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45494",
@@ -951,13 +930,36 @@
       "spots": 3,
       "unlimited": false,
       "start": "2027-03-06",
+      "end": "2027-03-06",
       "oneDay": true,
       "instructor": "James Comfort",
       "desc": "Discover San Francisco's southeastern waterfront with a self-guided tandem kayaking experience at India Basin Waterfront Park. One registration includes one tandem kayak and may be used by either one participant paddling solo or two participants paddling together. Bring a friend, family member, or partner, or enjoy the experience on your own as you paddle at your own pace and take in the views and natural surroundings of the India Basin waterfront area. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time.",
-      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour-of-india-basin/45494?locale=en-US"
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45494?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45476",
+      "id": "anc-45493",
+      "name": "Kayaking - Tandem Self Guided Tour of India Basin",
+      "category": "aquatics",
+      "tags": [
+        "nature"
+      ],
+      "location": "India Basin Waterfront Park",
+      "when": "Sat · 10:00 AM - 11:00 AM",
+      "dropIn": false,
+      "cost": "$38.75",
+      "ages": "8 yrs +",
+      "minAge": 8,
+      "spots": 1,
+      "unlimited": false,
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "oneDay": true,
+      "instructor": "James Comfort",
+      "desc": "Discover San Francisco's southeastern waterfront with a self-guided tandem kayaking experience at India Basin Waterfront Park. One registration includes one tandem kayak and may be used by either one participant paddling solo or two participants paddling together. Bring a friend, family member, or partner, or enjoy the experience on your own as you paddle at your own pace and take in the views and natural surroundings of the India Basin waterfront area. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45493?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45480",
       "name": "Kayaking - Tandem Self Guided Tour",
       "category": "aquatics",
       "tags": [
@@ -975,11 +977,11 @@
       "desc": "Discover the beauty of San Francisco’s waterways with a self-guided kayaking experience at Lake Merced. Paddle at your own pace while exploring the lake’s calm waters, wildlife, and natural surroundings. Enrollment includes the rental of one tandem kayak for up to two participants. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time. Participants should expect to get wet and are encouraged to bring a towel and a change of clothes.",
       "lat": 37.730302,
       "lng": -122.497867,
-      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour/45476?locale=en-US",
-      "end": "2027-02-10"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour/45480?locale=en-US",
+      "end": "2027-02-24"
     },
     {
-      "id": "anc-45473",
+      "id": "anc-45477",
       "name": "Kayaking - Tandem Self Guided Tour",
       "category": "aquatics",
       "tags": [
@@ -998,11 +1000,11 @@
       "desc": "Discover the beauty of San Francisco’s waterways with a self-guided kayaking experience at Lake Merced. Paddle at your own pace while exploring the lake’s calm waters, wildlife, and natural surroundings. Enrollment includes the rental of one tandem kayak for up to two participants. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time. Participants should expect to get wet and are encouraged to bring a towel and a change of clothes.",
       "lat": 37.730302,
       "lng": -122.497867,
-      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour/45473?locale=en-US",
-      "end": "2027-01-30"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour/45477?locale=en-US",
+      "end": "2027-02-13"
     },
     {
-      "id": "anc-45474",
+      "id": "anc-45478",
       "name": "Kayaking - Tandem Self Guided Tour",
       "category": "aquatics",
       "tags": [
@@ -1021,8 +1023,8 @@
       "desc": "Discover the beauty of San Francisco’s waterways with a self-guided kayaking experience at Lake Merced. Paddle at your own pace while exploring the lake’s calm waters, wildlife, and natural surroundings. Enrollment includes the rental of one tandem kayak for up to two participants. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time. Participants should expect to get wet and are encouraged to bring a towel and a change of clothes.",
       "lat": 37.730302,
       "lng": -122.497867,
-      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour/45474?locale=en-US",
-      "end": "2027-01-30"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/kayaking---tandem-self-guided-tour/45478?locale=en-US",
+      "end": "2027-02-13"
     },
     {
       "id": "anc-45486",
@@ -1039,7 +1041,7 @@
       "minAge": 8,
       "spots": 4,
       "unlimited": false,
-      "start": "2027-02-13",
+      "start": "2027-02-27",
       "end": "2027-03-13",
       "instructor": "James Comfort",
       "desc": "Discover the beauty of San Francisco’s waterways with a self-guided kayaking experience at Lake Merced. Paddle at your own pace while exploring the lake’s calm waters, wildlife, and natural surroundings. Enrollment includes the rental of one tandem kayak for up to two participants. Personal flotation devices are provided. Children 12 and under must be accompanied by an adult in the kayak. All participants must sign a release waiver on the day of their session and view the required safety videos before paddling. A link to the safety videos and waiver will be emailed the week before your scheduled time. Participants should expect to get wet and are encouraged to bring a towel and a change of clothes.",
@@ -1128,25 +1130,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46662?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45215",
-      "name": "Adult Swim - Improving Skills and Swimming Strokes",
-      "category": "aquatics",
-      "location": "Martin Luther King, Jr. Swimming Pool",
-      "when": "Sat · 11:15 AM - 11:45 AM",
-      "dropIn": false,
-      "cost": "$124.63",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-09",
-      "end": "2027-02-27",
-      "desc": "This class seeks to improve participants' proficiency in basic aquatic skills (including rotary breathing, surface dives and treading) and the six basic swimming strokes (i.e., front crawl, back crawl, butterfly, breaststroke, elementary backstroke and sidestroke). (The butterfly stroke is optional.) Participants also learn skills and concepts needed to stay safe around water, in addition to those needed to help themselves or others in an aquatic emergency.",
-      "lat": 37.725545,
-      "lng": -122.393722,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45215?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45275",
       "name": "Adult Swim - Improving Skills and Swimming Strokes",
       "category": "aquatics",
@@ -1164,6 +1147,25 @@
       "lat": 37.725545,
       "lng": -122.393722,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45275?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45215",
+      "name": "Adult Swim - Improving Skills and Swimming Strokes",
+      "category": "aquatics",
+      "location": "Martin Luther King, Jr. Swimming Pool",
+      "when": "Sat · 11:15 AM - 11:45 AM",
+      "dropIn": false,
+      "cost": "$124.63",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-09",
+      "end": "2027-02-27",
+      "desc": "This class seeks to improve participants' proficiency in basic aquatic skills (including rotary breathing, surface dives and treading) and the six basic swimming strokes (i.e., front crawl, back crawl, butterfly, breaststroke, elementary backstroke and sidestroke). (The butterfly stroke is optional.) Participants also learn skills and concepts needed to stay safe around water, in addition to those needed to help themselves or others in an aquatic emergency.",
+      "lat": 37.725545,
+      "lng": -122.393722,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45215?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45217",
@@ -1242,26 +1244,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45277?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45222",
-      "name": "Aquatics - Preschool Swim",
-      "category": "aquatics",
-      "location": "Martin Luther King, Jr. Swimming Pool",
-      "when": "Sat · 10:30 AM - 11:00 AM",
-      "dropIn": false,
-      "cost": "$87.97",
-      "ages": "Age at least 3 yrs but less than 6 yrs",
-      "minAge": 3,
-      "maxAge": 5,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-09",
-      "end": "2027-02-27",
-      "desc": "This level continues to focus on building more comfort and enjoyment in the water using songs, games and play. While introducing more structured play in the areas of bobbing, breath control, floating, gliding and kicking on front and back, in addition to arm rotations and other elementary skills. Children ages 3 and under are required to wear swim diapers while in the pool. The ratio is 1 adult per child. Swim classes are limited to one class per person per session.",
-      "lat": 37.725545,
-      "lng": -122.393722,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45222?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45281",
       "name": "King Barracuda Swim Team",
       "category": "aquatics",
@@ -1282,23 +1264,24 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45281?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45274",
-      "name": "Adult Swim - Improving Skills and Swimming Strokes",
+      "id": "anc-45222",
+      "name": "Aquatics - Preschool Swim",
       "category": "aquatics",
       "location": "Martin Luther King, Jr. Swimming Pool",
-      "when": "Wed & Fri · 11:15 AM - 11:45 AM",
+      "when": "Sat · 10:30 AM - 11:00 AM",
       "dropIn": false,
-      "cost": "$142.43",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 3,
+      "cost": "$87.97",
+      "ages": "Age at least 3 yrs but less than 6 yrs",
+      "minAge": 3,
+      "maxAge": 5,
+      "spots": 0,
       "unlimited": false,
-      "start": "2027-02-03",
-      "end": "2027-02-26",
-      "desc": "This class seeks to improve participants' proficiency in basic aquatic skills (including rotary breathing, surface dives and treading) and the six basic swimming strokes (i.e., front crawl, back crawl, butterfly, breaststroke, elementary backstroke and sidestroke). (The butterfly stroke is optional.) Participants also learn skills and concepts needed to stay safe around water, in addition to those needed to help themselves or others in an aquatic emergency.",
+      "start": "2027-01-09",
+      "end": "2027-02-27",
+      "desc": "This level continues to focus on building more comfort and enjoyment in the water using songs, games and play. While introducing more structured play in the areas of bobbing, breath control, floating, gliding and kicking on front and back, in addition to arm rotations and other elementary skills. Children ages 3 and under are required to wear swim diapers while in the pool. The ratio is 1 adult per child. Swim classes are limited to one class per person per session.",
       "lat": 37.725545,
       "lng": -122.393722,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45274?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45222?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45273",
@@ -1318,6 +1301,25 @@
       "lat": 37.725545,
       "lng": -122.393722,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45273?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45274",
+      "name": "Adult Swim - Improving Skills and Swimming Strokes",
+      "category": "aquatics",
+      "location": "Martin Luther King, Jr. Swimming Pool",
+      "when": "Wed & Fri · 11:15 AM - 11:45 AM",
+      "dropIn": false,
+      "cost": "$142.43",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 3,
+      "unlimited": false,
+      "start": "2027-02-03",
+      "end": "2027-02-26",
+      "desc": "This class seeks to improve participants' proficiency in basic aquatic skills (including rotary breathing, surface dives and treading) and the six basic swimming strokes (i.e., front crawl, back crawl, butterfly, breaststroke, elementary backstroke and sidestroke). (The butterfly stroke is optional.) Participants also learn skills and concepts needed to stay safe around water, in addition to those needed to help themselves or others in an aquatic emergency.",
+      "lat": 37.725545,
+      "lng": -122.393722,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45274?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45278",
@@ -1594,7 +1596,7 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46751?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-46586",
+      "id": "anc-46587",
       "name": "Level 1",
       "category": "aquatics",
       "location": "Rossi Swimming Pool",
@@ -1611,7 +1613,7 @@
       "desc": "This class is designed to orient participants to the aquatic environment and to help them gain basic aquatic skills. In addition, participants start learning about how to be safe around water. Children must be 48\" to participate. Registration is limited to one class per participant.",
       "lat": 37.779065,
       "lng": -122.45828,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46586?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46587?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-46615",
@@ -1712,26 +1714,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45211?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45213",
-      "name": "Aquatics - Parent and Tot Swim",
-      "category": "aquatics",
-      "location": "Rossi Swimming Pool",
-      "when": "Sun · 10:15 AM - 10:45 AM",
-      "dropIn": false,
-      "cost": "$50.27",
-      "ages": "Age at least 6m but less than 3 yrs",
-      "minAge": 0,
-      "maxAge": 2,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-31",
-      "end": "2027-02-28",
-      "desc": "This class will teach parents basic water safety while introducing tots to new skills and fun. Songs, water safety, entering and exiting the water, and holding techniques for the parents are some of the topics covered in this lesson. Infant or toddler is accompanied in the water by their caregiver. Children are required to wear swim diapers while in the pool. Swim classes are limited to one class per person per session.",
-      "lat": 37.779065,
-      "lng": -122.45828,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45213?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45212",
       "name": "Aquatics - Parent and Tot Swim",
       "category": "aquatics",
@@ -1750,6 +1732,26 @@
       "lat": 37.779065,
       "lng": -122.45828,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45212?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45213",
+      "name": "Aquatics - Parent and Tot Swim",
+      "category": "aquatics",
+      "location": "Rossi Swimming Pool",
+      "when": "Sun · 10:15 AM - 10:45 AM",
+      "dropIn": false,
+      "cost": "$50.27",
+      "ages": "Age at least 6m but less than 3 yrs",
+      "minAge": 0,
+      "maxAge": 2,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-31",
+      "end": "2027-02-28",
+      "desc": "This class will teach parents basic water safety while introducing tots to new skills and fun. Songs, water safety, entering and exiting the water, and holding techniques for the parents are some of the topics covered in this lesson. Infant or toddler is accompanied in the water by their caregiver. Children are required to wear swim diapers while in the pool. Swim classes are limited to one class per person per session.",
+      "lat": 37.779065,
+      "lng": -122.45828,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45213?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45272",
@@ -1911,25 +1913,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46652?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45294",
-      "name": "Adult Swim - Learning the Basics",
-      "category": "aquatics",
-      "location": "Sava Swimming Pool",
-      "when": "Wed · 5:30 PM - 6:00 PM",
-      "dropIn": false,
-      "cost": "$142.43",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-06",
-      "end": "2027-02-24",
-      "desc": "This class is designed to help participants gain basic aquatic skills and swimming strokes, including the front crawl, breaststroke and elementary backstroke. Participants also learn skills and concepts needed to stay safe around water, in addition to those needed to help themselves or others in an aquatic emergency.",
-      "lat": 37.737803,
-      "lng": -122.475897,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45294?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45293",
       "name": "Adult Swim - Improving Skills and Swimming Strokes",
       "category": "aquatics",
@@ -1947,6 +1930,25 @@
       "lat": 37.737803,
       "lng": -122.475897,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45293?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45294",
+      "name": "Adult Swim - Learning the Basics",
+      "category": "aquatics",
+      "location": "Sava Swimming Pool",
+      "when": "Wed · 5:30 PM - 6:00 PM",
+      "dropIn": false,
+      "cost": "$142.43",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-06",
+      "end": "2027-02-24",
+      "desc": "This class is designed to help participants gain basic aquatic skills and swimming strokes, including the front crawl, breaststroke and elementary backstroke. Participants also learn skills and concepts needed to stay safe around water, in addition to those needed to help themselves or others in an aquatic emergency.",
+      "lat": 37.737803,
+      "lng": -122.475897,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45294?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-46669",
@@ -2007,6 +2009,78 @@
       "lat": 37.737803,
       "lng": -122.475897,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46753?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-46171",
+      "name": "Day On The Bay",
+      "category": "aquatics",
+      "location": "St. Francis Yacht Club",
+      "when": "Sat · 9:00 AM - Noon",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "Age at least 9 yrs but less than 14 yrs",
+      "minAge": 9,
+      "maxAge": 13,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-03-13",
+      "oneDay": true,
+      "desc": "Join The Call of the Sea, St. Francis Yacht Club, andother youth, in a three-hour voyage on Seaward, an 82-foot ship. All youth will become sailors and scientistsfor the day. You will get to help sail the ship. You willalso get to learn about ecology, marine life, sailing skillsand teamwork. Seaward will do a lap of the bay. Youwill board at the docks of the St. Francis Yacht Club. Theroute will begin with a ride to the Golden Gate Bridge,a view from below the bridge and then will go aroundAngel Island, near Alcatraz and then, on the way backto the yacht club, you will sail past city landmarksalong the waterfront. Every participant should bringnon- skid shoes such as tennis shoes, long pants, ajacket and layers of clothes. The Saint Francis YachtClub will only be a pick up/drop off point for this class.There is no waiting area for parents or guardians. Theaddress is 99 Yacht Rd, San Francisco, CA 94123. Thisevent will go on rain or shine. Questions please con-tact Rex.Biteng@sfgov. org **EACH CHILD MAY SIGNUP FOR ONLY ONE SESSION",
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/day-on-the-bay/46171?locale=en-US"
+    },
+    {
+      "id": "anc-46172",
+      "name": "Day On The Bay",
+      "category": "aquatics",
+      "location": "St. Francis Yacht Club",
+      "when": "Sat · 1:00 PM - 4:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "Age at least 9 yrs but less than 14 yrs",
+      "minAge": 9,
+      "maxAge": 13,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-03-13",
+      "oneDay": true,
+      "desc": "Join The Call of the Sea, St. Francis Yacht Club, andother youth, in a three-hour voyage on Seaward, an 82-foot ship. All youth will become sailors and scientistsfor the day. You will get to help sail the ship. You willalso get to learn about ecology, marine life, sailing skillsand teamwork. Seaward will do a lap of the bay. Youwill board at the docks of the St. Francis Yacht Club. Theroute will begin with a ride to the Golden Gate Bridge,a view from below the bridge and then will go aroundAngel Island, near Alcatraz and then, on the way backto the yacht club, you will sail past city landmarksalong the waterfront. Every participant should bringnon- skid shoes such as tennis shoes, long pants, ajacket and layers of clothes. The Saint Francis YachtClub will only be a pick up/drop off point for this class.There is no waiting area for parents or guardians. Theaddress is 99 Yacht Rd, San Francisco, CA 94123. Thisevent will go on rain or shine. Questions please con-tact Rex.Biteng@sfgov. org **EACH CHILD MAY SIGNUP FOR ONLY ONE SESSION",
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/day-on-the-bay/46172?locale=en-US"
+    },
+    {
+      "id": "anc-46173",
+      "name": "Day On The Bay",
+      "category": "aquatics",
+      "location": "St. Francis Yacht Club",
+      "when": "Sun · 9:00 AM - Noon",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "Age at least 9 yrs but less than 14 yrs",
+      "minAge": 9,
+      "maxAge": 13,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-03-14",
+      "oneDay": true,
+      "desc": "Join The Call of the Sea, St. Francis Yacht Club, andother youth, in a three-hour voyage on Seaward, an 82-foot ship. All youth will become sailors and scientistsfor the day. You will get to help sail the ship. You willalso get to learn about ecology, marine life, sailing skillsand teamwork. Seaward will do a lap of the bay. Youwill board at the docks of the St. Francis Yacht Club. Theroute will begin with a ride to the Golden Gate Bridge,a view from below the bridge and then will go aroundAngel Island, near Alcatraz and then, on the way backto the yacht club, you will sail past city landmarksalong the waterfront. Every participant should bringnon- skid shoes such as tennis shoes, long pants, ajacket and layers of clothes. The Saint Francis YachtClub will only be a pick up/drop off point for this class.There is no waiting area for parents or guardians. Theaddress is 99 Yacht Rd, San Francisco, CA 94123. Thisevent will go on rain or shine. Questions please con-tact Rex.Biteng@sfgov. org **EACH CHILD MAY SIGNUP FOR ONLY ONE SESSION",
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/day-on-the-bay/46173?locale=en-US"
+    },
+    {
+      "id": "anc-46174",
+      "name": "Day On The Bay",
+      "category": "aquatics",
+      "location": "St. Francis Yacht Club",
+      "when": "Sun · 1:00 PM - 4:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "Age at least 9 yrs but less than 14 yrs",
+      "minAge": 9,
+      "maxAge": 13,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-03-14",
+      "oneDay": true,
+      "desc": "Join The Call of the Sea, St. Francis Yacht Club, andother youth, in a three-hour voyage on Seaward, an 82-foot ship. All youth will become sailors and scientistsfor the day. You will get to help sail the ship. You willalso get to learn about ecology, marine life, sailing skillsand teamwork. Seaward will do a lap of the bay. Youwill board at the docks of the St. Francis Yacht Club. Theroute will begin with a ride to the Golden Gate Bridge,a view from below the bridge and then will go aroundAngel Island, near Alcatraz and then, on the way backto the yacht club, you will sail past city landmarksalong the waterfront. Every participant should bringnon- skid shoes such as tennis shoes, long pants, ajacket and layers of clothes. The Saint Francis YachtClub will only be a pick up/drop off point for this class.There is no waiting area for parents or guardians. Theaddress is 99 Yacht Rd, San Francisco, CA 94123. Thisevent will go on rain or shine. Questions please con-tact Rex.Biteng@sfgov. org **EACH CHILD MAY SIGNUP FOR ONLY ONE SESSION",
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/day-on-the-bay/46174?locale=en-US"
     },
     {
       "id": "anc-45417",
@@ -3258,6 +3332,24 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45681?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
+      "id": "anc-45683",
+      "name": "Exploration in Clay",
+      "category": "arts",
+      "location": "Mission Arts Center",
+      "when": "Sat · 10:00 AM - 1:00 PM",
+      "dropIn": false,
+      "cost": "$395.88",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 4,
+      "unlimited": false,
+      "start": "2027-01-16",
+      "end": "2027-03-13",
+      "instructor": "Erik James",
+      "desc": "Explore the myriad of sculptural potential in clay. We will cover basic ceramic hand-building, wheel thrown forms, surface decorations and glazing. Instructorwill work with advanced students to explore and develop individual techniquesand projects. All levels welcome.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45683?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
       "id": "anc-45682",
       "name": "Creative Worlds Studio: Imaginative Art",
       "category": "arts",
@@ -3275,24 +3367,6 @@
       "instructor": "David Morritt",
       "desc": "Students will create imaginary scenes, transform everyday objects into abstract art, and explore mixed-media projects in drawing, painting, collage, and light sculpture, all while building strong visual storytelling and foundational art skills for secondary visual arts education.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45682?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
-      "id": "anc-45683",
-      "name": "Exploration in Clay",
-      "category": "arts",
-      "location": "Mission Arts Center",
-      "when": "Sat · 10:00 AM - 1:00 PM",
-      "dropIn": false,
-      "cost": "$395.88",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 4,
-      "unlimited": false,
-      "start": "2027-01-16",
-      "end": "2027-03-13",
-      "instructor": "Erik James",
-      "desc": "Explore the myriad of sculptural potential in clay. We will cover basic ceramic hand-building, wheel thrown forms, surface decorations and glazing. Instructorwill work with advanced students to explore and develop individual techniquesand projects. All levels welcome.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45683?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45684",
@@ -3860,24 +3934,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45974?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45975",
-      "name": "Ceramics: Potter's Wheel",
-      "category": "arts",
-      "location": "Randall Museum",
-      "when": "Fri · 10:00 AM - 1:00 PM",
-      "dropIn": false,
-      "cost": "$536.76–$547.19",
-      "ages": "15 yrs +",
-      "minAge": 15,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-15",
-      "end": "2027-03-12",
-      "instructor": "Darien Prendergast",
-      "desc": "Come learn the potter's wheel with us! This friendly & supportive studio is the perfect place to develop your throwing skills. You'll learn to wedge, center, and pull up the clay walls of your wheel-thrown clay pieces. Begin throwing cups & bowls and progress at your own pace to more advanced forms like vases and plates. Please bring your own apron. NOTE: New students must attend the first three class meetings.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45975?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45976",
       "name": "Ceramics: Potter's Wheel",
       "category": "arts",
@@ -3894,6 +3950,24 @@
       "instructor": "Mariko Allbritton",
       "desc": "Come learn the potter's wheel with us! This friendly & supportive studio is the perfect place to develop your throwing skills. You'll learn to wedge, center, and pull up the clay walls of your wheel-thrown clay pieces. Begin throwing cups & bowls and progress at your own pace to more advanced forms like vases and plates. Please bring your own apron. NOTE: New students must attend the first three class meetings.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45976?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45975",
+      "name": "Ceramics: Potter's Wheel",
+      "category": "arts",
+      "location": "Randall Museum",
+      "when": "Fri · 10:00 AM - 1:00 PM",
+      "dropIn": false,
+      "cost": "$536.76–$547.19",
+      "ages": "15 yrs +",
+      "minAge": 15,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-15",
+      "end": "2027-03-12",
+      "instructor": "Darien Prendergast",
+      "desc": "Come learn the potter's wheel with us! This friendly & supportive studio is the perfect place to develop your throwing skills. You'll learn to wedge, center, and pull up the clay walls of your wheel-thrown clay pieces. Begin throwing cups & bowls and progress at your own pace to more advanced forms like vases and plates. Please bring your own apron. NOTE: New students must attend the first three class meetings.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45975?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45989",
@@ -4046,24 +4120,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45999?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-46000",
-      "name": "Woodworking I: Shaker Table",
-      "category": "arts",
-      "location": "Randall Museum",
-      "when": "Thu · 6:30 PM - 9:30 PM",
-      "dropIn": false,
-      "cost": "$536.76–$547.19",
-      "ages": "15 yrs +",
-      "minAge": 15,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-14",
-      "end": "2027-03-11",
-      "instructor": "Lara Chan",
-      "desc": "Our project-based beginning classes provide a thorough introduction to woodworking tools, techniques and machinery. As you build a Shaker table, you'll learn how to safely operate the workhorses of the wood shop: table saws, jointers, planers, bandsaws, and more. You'll learn about wood selection, milling, joinery, scraping, sanding, assembly, and finishing. NOTE: Please don't sign up for the class if you cannot make every session; for safety reasons, students who miss 2 or more meetings may be dropped. A $50 materials fee is folded into the overall cost of the class. Prerequisite: Woodworking Safety Orientation. Students who have not met the prerequisite will be withdrawn and charged a 20% refund processing fee.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46000?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-46001",
       "name": "Woodworking in Small Spaces: Hand Tools",
       "category": "arts",
@@ -4082,23 +4138,22 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46001?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-46002",
-      "name": "Woodworking Safety Orientation",
+      "id": "anc-46000",
+      "name": "Woodworking I: Shaker Table",
       "category": "arts",
       "location": "Randall Museum",
-      "when": "Tue · 6:30 PM - 9:00 PM",
+      "when": "Thu · 6:30 PM - 9:30 PM",
       "dropIn": false,
-      "cost": "$47.13–$57.60",
+      "cost": "$536.76–$547.19",
       "ages": "15 yrs +",
       "minAge": 15,
-      "spots": 17,
+      "spots": 0,
       "unlimited": false,
-      "start": "2027-01-05",
-      "end": "2027-01-05",
-      "oneDay": true,
-      "instructor": "Deirdre Visser",
-      "desc": "This class is a prerequisite and must be taken before your first woodworking class. Tour the entire shop and learn how to safely operate our shop's woodworking machines. The safety orientation must be taken no earlier than the preceding session. Free refresher available to returning students.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46002?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "start": "2027-01-14",
+      "end": "2027-03-11",
+      "instructor": "Lara Chan",
+      "desc": "Our project-based beginning classes provide a thorough introduction to woodworking tools, techniques and machinery. As you build a Shaker table, you'll learn how to safely operate the workhorses of the wood shop: table saws, jointers, planers, bandsaws, and more. You'll learn about wood selection, milling, joinery, scraping, sanding, assembly, and finishing. NOTE: Please don't sign up for the class if you cannot make every session; for safety reasons, students who miss 2 or more meetings may be dropped. A $50 materials fee is folded into the overall cost of the class. Prerequisite: Woodworking Safety Orientation. Students who have not met the prerequisite will be withdrawn and charged a 20% refund processing fee.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46000?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-46003",
@@ -4118,6 +4173,25 @@
       "instructor": "Deirdre Visser",
       "desc": "This class is a prerequisite and must be taken before your first woodworking class. Tour the entire shop and learn how to safely operate our shop's woodworking machines. The safety orientation must be taken no earlier than the preceding session. Free refresher available to returning students.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46003?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-46002",
+      "name": "Woodworking Safety Orientation",
+      "category": "arts",
+      "location": "Randall Museum",
+      "when": "Tue · 6:30 PM - 9:00 PM",
+      "dropIn": false,
+      "cost": "$47.13–$57.60",
+      "ages": "15 yrs +",
+      "minAge": 15,
+      "spots": 17,
+      "unlimited": false,
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "oneDay": true,
+      "instructor": "Deirdre Visser",
+      "desc": "This class is a prerequisite and must be taken before your first woodworking class. Tour the entire shop and learn how to safely operate our shop's woodworking machines. The safety orientation must be taken no earlier than the preceding session. Free refresher available to returning students.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46002?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-46004",
@@ -4265,24 +4339,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45797?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45799",
-      "name": "Watercolor - Beginning",
-      "category": "arts",
-      "location": "Sharon Art Studio",
-      "when": "Tue · 10:00 AM - 1:00 PM",
-      "dropIn": false,
-      "cost": "$326.75–$352.94",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-12",
-      "end": "2027-03-02",
-      "instructor": "Carlo Grunfeld",
-      "desc": "Learn watercolor fundamentals through direct observation and hands on practice. Work from still life while exploring how drawing, careful observation, and visual perception support successful painting. Exercises introduce color mixing and the different effects created when watercolor is applied to wet and dry paper. Because drawing provides the structure for the paintings, participants should already feel comfortable with basic drawing. The class builds practical understanding of washes, edges, color, and form. Materials are provided and included in the class fee.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45799?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45798",
       "name": "Glass - Advanced",
       "category": "arts",
@@ -4301,6 +4357,24 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45798?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
+      "id": "anc-45799",
+      "name": "Watercolor - Beginning",
+      "category": "arts",
+      "location": "Sharon Art Studio",
+      "when": "Tue · 10:00 AM - 1:00 PM",
+      "dropIn": false,
+      "cost": "$326.75–$352.94",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-12",
+      "end": "2027-03-02",
+      "instructor": "Carlo Grunfeld",
+      "desc": "Learn watercolor fundamentals through direct observation and hands on practice. Work from still life while exploring how drawing, careful observation, and visual perception support successful painting. Exercises introduce color mixing and the different effects created when watercolor is applied to wet and dry paper. Because drawing provides the structure for the paintings, participants should already feel comfortable with basic drawing. The class builds practical understanding of washes, edges, color, and form. Materials are provided and included in the class fee.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45799?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
       "id": "anc-45800",
       "name": "Casting in Silver",
       "category": "arts",
@@ -4317,24 +4391,6 @@
       "instructor": "Erik James",
       "desc": "Explore lost wax casting and learn how a wax model can be transformed into a finished metal object. Work with wax using hot and cold techniques to create jewelry designs that will later be cast in silver. Each participant receives one flask for arranging wax pieces and planning the scale of the work. The instructor completes the casting process while class time focuses on designing and preparing successful wax models. Basic materials are included. Participants are responsible for purchasing the sterling silver needed for their pieces. Beginners are welcome.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45800?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
-      "id": "anc-45802",
-      "name": "Ceramics - Sharon Art Studio",
-      "category": "arts",
-      "location": "Sharon Art Studio",
-      "when": "Mon · 6:30 PM - 9:30 PM",
-      "dropIn": false,
-      "cost": "$285.91–$312.09",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-11",
-      "end": "2027-03-08",
-      "instructor": "Susan Gold",
-      "desc": "This class introduces hand building techniques including pinch, coil, and slab construction, and basic wheel throwing techniques of wedging, centering, throwing cups and bowls, and trimming. Instructor provides individual guidance for all skill levels. Surface decoration and glazing techniques will also be explored. Clay is available for purchase at the studio with a 100-pound clay limit per session. No outside clay or glazes allowed. Students must purchase a basic pottery tool kit prior to the first day of class. Suggested materials list can be found at sharonartstudio.org. Students may enroll in only one ceramics class per session. Note: New students (new to ceramics or Sharon Art Studio) must attend the first three classes. All skill levels welcome.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45802?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45801",
@@ -4371,6 +4427,24 @@
       "instructor": "Katina Price",
       "desc": "This class introduces hand building techniques including pinch, coil, and slab construction, and basic wheel throwing techniques of wedging, centering, throwing cups and bowls, and trimming. Instructor provides individual guidance for all skill levels. Surface decoration and glazing techniques will also be explored. Clay is available for purchase at the studio with a 100-pound clay limit per session. No outside clay or glazes allowed. Students must purchase a basic pottery tool kit prior to the first day of class. Suggested materials list can be found at sharonartstudio.org. Students may enroll in only one ceramics class per session. Note: New students (new to ceramics or Sharon Art Studio) must attend the first three classes. All skill levels welcome.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45803?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45802",
+      "name": "Ceramics - Sharon Art Studio",
+      "category": "arts",
+      "location": "Sharon Art Studio",
+      "when": "Mon · 6:30 PM - 9:30 PM",
+      "dropIn": false,
+      "cost": "$285.91–$312.09",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-11",
+      "end": "2027-03-08",
+      "instructor": "Susan Gold",
+      "desc": "This class introduces hand building techniques including pinch, coil, and slab construction, and basic wheel throwing techniques of wedging, centering, throwing cups and bowls, and trimming. Instructor provides individual guidance for all skill levels. Surface decoration and glazing techniques will also be explored. Clay is available for purchase at the studio with a 100-pound clay limit per session. No outside clay or glazes allowed. Students must purchase a basic pottery tool kit prior to the first day of class. Suggested materials list can be found at sharonartstudio.org. Students may enroll in only one ceramics class per session. Note: New students (new to ceramics or Sharon Art Studio) must attend the first three classes. All skill levels welcome.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45802?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45804",
@@ -4499,24 +4573,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45810?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45811",
-      "name": "Ceramics Open Studio",
-      "category": "arts",
-      "location": "Sharon Art Studio",
-      "when": "Mon · 1:30 PM - 3:30 PM",
-      "dropIn": false,
-      "cost": "$102.63–$128.82",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 12,
-      "unlimited": false,
-      "start": "2027-01-11",
-      "end": "2027-03-08",
-      "instructor": "Elizabeth Liu",
-      "desc": "For enrolled ceramics students at Sharon Art Studio who want more, we offer Open Studio! Students can practice wheel throwing, hand building, and glazing or trimming their pieces. There is no instruction provided during Open Studio time. All firing is done by an instructor at no additional charge. Registration is available at Sharon Art Studio only.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45811?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45812",
       "name": "Ceramics Open Studio",
       "category": "arts",
@@ -4533,6 +4589,24 @@
       "instructor": "Katina Price",
       "desc": "For enrolled ceramics students at Sharon Art Studio who want more, we offer Open Studio! Students can practice wheel throwing, hand building, and glazing or trimming their pieces. There is no instruction provided during Open Studio time. All firing is done by an instructor at no additional charge. Registration is available at Sharon Art Studio only.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45812?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45811",
+      "name": "Ceramics Open Studio",
+      "category": "arts",
+      "location": "Sharon Art Studio",
+      "when": "Mon · 1:30 PM - 3:30 PM",
+      "dropIn": false,
+      "cost": "$102.63–$128.82",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 12,
+      "unlimited": false,
+      "start": "2027-01-11",
+      "end": "2027-03-08",
+      "instructor": "Elizabeth Liu",
+      "desc": "For enrolled ceramics students at Sharon Art Studio who want more, we offer Open Studio! Students can practice wheel throwing, hand building, and glazing or trimming their pieces. There is no instruction provided during Open Studio time. All firing is done by an instructor at no additional charge. Registration is available at Sharon Art Studio only.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45811?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45813",
@@ -4589,25 +4663,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45815?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45817",
-      "name": "Ceramics: Tween/Teen Ceramics",
-      "category": "arts",
-      "location": "Sharon Art Studio",
-      "when": "Thu · 4:30 PM - 6:00 PM",
-      "dropIn": false,
-      "cost": "$163.38–$189.56",
-      "ages": "Age at least 11 yrs but less than 18 yrs",
-      "minAge": 11,
-      "maxAge": 17,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-21",
-      "end": "2027-03-11",
-      "instructor": "Jody Murphy",
-      "desc": "This after school ceramics program is accessible to all skill levels and offers the opportunity to try a variety of ceramic techniques. We’ll explore hand building, throwing on the wheel, surface texture, and glazing. Materials are included in the price of the class.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45817?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45816",
       "name": "Ceramics: Tween/Teen Ceramics",
       "category": "arts",
@@ -4627,25 +4682,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45816?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45820",
-      "name": "Ceramics: Tween/Teen Ceramics",
-      "category": "arts",
-      "location": "Sharon Art Studio",
-      "when": "Tue · 4:30 PM - 6:00 PM",
-      "dropIn": false,
-      "cost": "$163.38–$189.56",
-      "ages": "Age at least 11 yrs but less than 18 yrs",
-      "minAge": 11,
-      "maxAge": 17,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-19",
-      "end": "2027-03-09",
-      "instructor": "Jody Murphy",
-      "desc": "This after school ceramics program is accessible to all skill levels and offers the opportunity to try a variety of ceramic techniques. We'll explore hand building, throwing on the wheel, surface texture, and glazing. Tools and clay are included in the price of the class.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45820?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45818",
       "name": "Ceramics: Tween/Teen Ceramics",
       "category": "arts",
@@ -4663,6 +4699,44 @@
       "instructor": "Christine Penfield",
       "desc": "This after school ceramics program is accessible to all skill levels and offers the opportunity to try a variety of ceramic techniques. We’ll explore hand building, throwing on the wheel, surface texture, and glazing. Materials are included in the price of the class.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45818?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45817",
+      "name": "Ceramics: Tween/Teen Ceramics",
+      "category": "arts",
+      "location": "Sharon Art Studio",
+      "when": "Thu · 4:30 PM - 6:00 PM",
+      "dropIn": false,
+      "cost": "$163.38–$189.56",
+      "ages": "Age at least 11 yrs but less than 18 yrs",
+      "minAge": 11,
+      "maxAge": 17,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-21",
+      "end": "2027-03-11",
+      "instructor": "Jody Murphy",
+      "desc": "This after school ceramics program is accessible to all skill levels and offers the opportunity to try a variety of ceramic techniques. We’ll explore hand building, throwing on the wheel, surface texture, and glazing. Materials are included in the price of the class.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45817?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45820",
+      "name": "Ceramics: Tween/Teen Ceramics",
+      "category": "arts",
+      "location": "Sharon Art Studio",
+      "when": "Tue · 4:30 PM - 6:00 PM",
+      "dropIn": false,
+      "cost": "$163.38–$189.56",
+      "ages": "Age at least 11 yrs but less than 18 yrs",
+      "minAge": 11,
+      "maxAge": 17,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-19",
+      "end": "2027-03-09",
+      "instructor": "Jody Murphy",
+      "desc": "This after school ceramics program is accessible to all skill levels and offers the opportunity to try a variety of ceramic techniques. We'll explore hand building, throwing on the wheel, surface texture, and glazing. Tools and clay are included in the price of the class.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45820?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45819",
@@ -4775,24 +4849,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45824?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45827",
-      "name": "Glass",
-      "category": "arts",
-      "location": "Sharon Art Studio",
-      "when": "Fri · 2:00 PM - 5:00 PM",
-      "dropIn": false,
-      "cost": "$339.32–$365.50",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-15",
-      "end": "2027-03-12",
-      "instructor": "Elizabeth Liu",
-      "desc": "Instruction of beginner and intermediate leaded glass techniques. Advanced students work on more sophisticated projects. Class fee includes introductory glass project, use of tools and some materials. Students will be responsible for purchasing materials for personal projects (which can be costly). Material list provided at first class. Glass cutting requires normal hand dexterity. New students (new to glass or the studio) must attend the first class to receive instruction that will not be repeated. Advanced students: No grinding the first 2 hours of the first class. Note: Students may enroll in only one glass class per session. No glass fusing allowed during this class.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45827?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45826",
       "name": "Glass",
       "category": "arts",
@@ -4809,6 +4865,24 @@
       "instructor": "Alison Burek",
       "desc": "Instruction of beginner and intermediate leaded glass techniques. Advanced students work on more sophisticated projects. Class fee includes introductory glass project, use of tools and some materials. Students will be responsible for purchasing materials for personal projects (which can be costly). Material list provided at first class. Glass cutting requires normal hand dexterity. New students (new to glass or the studio) must attend the first class to receive instruction that will not be repeated. Advanced students: No grinding the first 2 hours of the first class. Note: Students may enroll in only one glass class per session. No glass fusing allowed during this class.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45826?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45827",
+      "name": "Glass",
+      "category": "arts",
+      "location": "Sharon Art Studio",
+      "when": "Fri · 2:00 PM - 5:00 PM",
+      "dropIn": false,
+      "cost": "$339.32–$365.50",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-15",
+      "end": "2027-03-12",
+      "instructor": "Elizabeth Liu",
+      "desc": "Instruction of beginner and intermediate leaded glass techniques. Advanced students work on more sophisticated projects. Class fee includes introductory glass project, use of tools and some materials. Students will be responsible for purchasing materials for personal projects (which can be costly). Material list provided at first class. Glass cutting requires normal hand dexterity. New students (new to glass or the studio) must attend the first class to receive instruction that will not be repeated. Advanced students: No grinding the first 2 hours of the first class. Note: Students may enroll in only one glass class per session. No glass fusing allowed during this class.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45827?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45828",
@@ -5301,24 +5375,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45880?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45882",
-      "name": "Guided Independent Jewelry with Kenna",
-      "category": "arts",
-      "location": "Sharon Art Studio",
-      "when": "Wed · 1:00 PM - 4:00 PM",
-      "dropIn": false,
-      "cost": "$414.73–$440.91",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 9,
-      "unlimited": false,
-      "start": "2027-01-13",
-      "end": "2027-03-03",
-      "instructor": "Kenna Roberts",
-      "desc": "*** Please note this class has been updated to 8 sessions*** Develop an independent jewelry project with individualized guidance from Kenna Roberts. This class is for participants who have completed at least one jewelry class at Sharon Art Studio and are ready for self directed work. Refine a project concept, plan a fabrication strategy, and receive support in techniques such as forming, sawing, texturing, soldering, enameling, cold connections, beading, wire wrapping, and upcycling. Projects must be approved by the instructor. Basic materials and studio tools are provided. Specialized materials may need to be purchased separately.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45882?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45881",
       "name": "Guided Independent Jewelry with Sarah",
       "category": "arts",
@@ -5337,22 +5393,22 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45881?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45883",
-      "name": "Guided Independent Jewelry with Erik",
+      "id": "anc-45882",
+      "name": "Guided Independent Jewelry with Kenna",
       "category": "arts",
       "location": "Sharon Art Studio",
-      "when": "Thu · 10:00 AM - 1:00 PM",
+      "when": "Wed · 1:00 PM - 4:00 PM",
       "dropIn": false,
       "cost": "$414.73–$440.91",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 6,
+      "spots": 9,
       "unlimited": false,
-      "start": "2027-01-21",
-      "end": "2027-03-11",
-      "instructor": "Erik James",
-      "desc": "** Please note this class has been updated to 8 weeks and the time has changed to 10-1pm** Develop an independent jewelry project with individualized guidance from Erik James. This class is for participants who have completed at least one jewelry class at Sharon Art Studio and are ready for self directed work. Shape a project idea, plan the steps needed to complete it, and receive support from concept through execution. Erik can provide guidance in figure sculpting, die forming, texture, and related fabrication techniques. Projects must be approved by the instructor. Basic jewelry materials and shared studio tools are provided. Additional project materials may need to be purchased separately.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45883?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "start": "2027-01-13",
+      "end": "2027-03-03",
+      "instructor": "Kenna Roberts",
+      "desc": "*** Please note this class has been updated to 8 sessions*** Develop an independent jewelry project with individualized guidance from Kenna Roberts. This class is for participants who have completed at least one jewelry class at Sharon Art Studio and are ready for self directed work. Refine a project concept, plan a fabrication strategy, and receive support in techniques such as forming, sawing, texturing, soldering, enameling, cold connections, beading, wire wrapping, and upcycling. Projects must be approved by the instructor. Basic materials and studio tools are provided. Specialized materials may need to be purchased separately.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45882?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45884",
@@ -5371,6 +5427,24 @@
       "instructor": "Sierra Apicella",
       "desc": "Design and fabricate a functional belt buckle while learning traditional cold connection metalworking techniques. Work with nickel silver, brass, and copper while practicing piercing, filing, stamping, texturing, hammering, forming, layering metals, riveting, tab setting, and surface finishing. Because the project uses mechanical connections rather than solder, you will learn ways to join and build metal forms without heat. Move from design through fabrication and finishing while considering both function and visual detail. No soldering is required, and the class is beginner friendly.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45884?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45883",
+      "name": "Guided Independent Jewelry with Erik",
+      "category": "arts",
+      "location": "Sharon Art Studio",
+      "when": "Thu · 10:00 AM - 1:00 PM",
+      "dropIn": false,
+      "cost": "$414.73–$440.91",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 6,
+      "unlimited": false,
+      "start": "2027-01-21",
+      "end": "2027-03-11",
+      "instructor": "Erik James",
+      "desc": "** Please note this class has been updated to 8 weeks and the time has changed to 10-1pm** Develop an independent jewelry project with individualized guidance from Erik James. This class is for participants who have completed at least one jewelry class at Sharon Art Studio and are ready for self directed work. Shape a project idea, plan the steps needed to complete it, and receive support from concept through execution. Erik can provide guidance in figure sculpting, die forming, texture, and related fabrication techniques. Projects must be approved by the instructor. Basic jewelry materials and shared studio tools are provided. Additional project materials may need to be purchased separately.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45883?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45886",
@@ -5513,7 +5587,7 @@
       "cost": "$52.36",
       "ages": "21 yrs +",
       "minAge": 21,
-      "spots": 1765,
+      "spots": 1744,
       "unlimited": false,
       "desc": "ONE LOTTERY REGISTRATION PER HOUSEHOLD There is a $50 lottery application fee. If you receive a reservation, this will be applied to your invoice. If you cancel, you will forfeit the $50. If you do not receive a reservation, the $50 will be credited to your Rec and Park account. This fee is not refundable if you cancel your reservation. Read the Registration and Reservation Information before applying. SF Residents: Click here to upload your proof of residency documents. In order to be included in the SF Resident Lottery, proof of residency will be required with registration and due by 1/4/27 at 5pm. Lottery applications still close on 1/4/27 at 5pm. Camp Mather is a rustic family camp located right next door to Yosemite. With full recreation amenities including a swimming pool, swimming lake, sport activities, supervised recreation programs for all ages, evening campfire entertainment and more, you and your family will enjoy this week-long vacation. Stay in one of our rustic cabins or reserve a tent site. Guests enjoy 3 delicious meals each day, served cafeteria style with excellent service. Please read all registration and reservation information prior to registering into the lottery. Go to the Camp Mather webpage for all info on Camp Mather, including registration and reservation and Campership information. June 20-26 is Inclusion Week. Open to all! During this week, Recreation and Parks will provide trained staff to help facilitate participation for visitors with disabilities in camp activities, and provide some great specialized activities. We invite you to register for any week at camp, but we encourage you to consider choosing Inclusion Week. We are confident the enhanced activities will benefit all with and without disabilities, as well as offer all the children the opportunity to make new friends. Lottery Registration closes at 5pm on Monday 1/4/27.",
       "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/camp-mather-lottery-registration/46175?locale=en-US"
@@ -5994,22 +6068,22 @@
       "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/adult-jazz/45315?locale=en-US"
     },
     {
-      "id": "anc-45303",
-      "name": "Harvey Milk Pride Color Guard",
+      "id": "anc-45673",
+      "name": "Body Worship",
       "category": "dance",
       "location": "Harvey Milk Center For The Arts",
-      "when": "Tue · 7:00 PM - 8:30 PM",
+      "when": "Tue · 5:00 PM - 6:30 PM",
       "dropIn": false,
-      "cost": "$94.26",
+      "cost": "$175.94",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 9,
+      "spots": 4,
       "unlimited": false,
       "start": "2027-01-12",
       "end": "2027-03-09",
-      "instructor": "Brian Hernandez",
-      "desc": "Be a part of the Harvey Milk Pride Color Guard! Harvey Milk Pride Color Guard is an inclusive performance-based community group. No prior color guard or dance experience is required. Members will learn basic color guard skills and choreography in a nurturing environment to be performed at various events in the Bay Area, including the SF Pride Parade and Castro Street Fair. Regular rehearsals are Tuesday evenings at the Harvey Milk Center for the Arts, with additional weekend rehearsals leading up to performances. For more information, and how to become a member, email nicola.bosco@sfgov.org or harveymilkpridecolorguard@gmail.com.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45303?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "instructor": "Jose Cital",
+      "desc": "Come lift your spirit and build physical confidence through movement and dance‑based exercise! This class features a 55‑minute warm‑up and cardio workout designed to strengthen your core, increase flexibility, and develop clean, confident technique. We’ll finish with 30 minutes of choreography inspired by an eclectic blend of styles, from Jazz and Contemporary to Voguing and Hip‑Hop. The goal is simple: leave every class feeling empowered, sassy, and full of self‑love. Join us and groove it out!",
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/body-worship/45673?locale=en-US"
     },
     {
       "id": "anc-45302",
@@ -6027,7 +6101,43 @@
       "end": "2027-03-09",
       "instructor": "Linden Cady",
       "desc": "BollyX is perfect for anyone looking to dance to Bollywood music, get their heart rate up, and spread more joy in the world! BollyX is a Bollywood-inspired cardio dance-fitness program that combines dynamic choreography with music from around the world.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45302?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/bollyx/45302?locale=en-US"
+    },
+    {
+      "id": "anc-45656",
+      "name": "Chinese Folk Dance",
+      "category": "dance",
+      "location": "Harvey Milk Center For The Arts",
+      "when": "Thu · 10:00 AM - Noon",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 46,
+      "unlimited": false,
+      "start": "2027-01-14",
+      "end": "2027-03-11",
+      "instructor": "Xiao Ci Chen Wong",
+      "desc": "Learn the fundamentals for Chinese folk dance including native traditional Chinese dance and international folk dances. Lessons will focus on learning basic steps while improving balance and strength. Please wear comfortable shoes and clothing.",
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/chinese-folk-dance/45656?locale=en-US"
+    },
+    {
+      "id": "anc-45303",
+      "name": "Harvey Milk Pride Color Guard",
+      "category": "dance",
+      "location": "Harvey Milk Center For The Arts",
+      "when": "Tue · 7:00 PM - 8:30 PM",
+      "dropIn": false,
+      "cost": "$94.26",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 9,
+      "unlimited": false,
+      "start": "2027-01-12",
+      "end": "2027-03-09",
+      "instructor": "Brian Hernandez",
+      "desc": "Be a part of the Harvey Milk Pride Color Guard! Harvey Milk Pride Color Guard is an inclusive performance-based community group. No prior color guard or dance experience is required. Members will learn basic color guard skills and choreography in a nurturing environment to be performed at various events in the Bay Area, including the SF Pride Parade and Castro Street Fair. Regular rehearsals are Tuesday evenings at the Harvey Milk Center for the Arts, with additional weekend rehearsals leading up to performances. For more information, and how to become a member, email nicola.bosco@sfgov.org or harveymilkpridecolorguard@gmail.com.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45303?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45401",
@@ -6048,24 +6158,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45401?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45656",
-      "name": "Chinese Folk Dance",
-      "category": "dance",
-      "location": "Harvey Milk Center For The Arts",
-      "when": "Thu · 10:00 AM - Noon",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 46,
-      "unlimited": false,
-      "start": "2027-01-14",
-      "end": "2027-03-11",
-      "instructor": "Xiao Ci Chen Wong",
-      "desc": "Learn the fundamentals for Chinese folk dance including native traditional Chinese dance and international folk dances. Lessons will focus on learning basic steps while improving balance and strength. Please wear comfortable shoes and clothing.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45656?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45657",
       "name": "International Folk Dance",
       "category": "dance",
@@ -6082,24 +6174,6 @@
       "instructor": "Barbara Duhl",
       "desc": "Come learn Folk Dances from around the world. Note that we are listed as a senior class, but ALL AGES ARE WELCOME! We encourage all experience levels from beginners to long-time dancers to join us. We learn a variety of dances: circle, line, set, couples, trios - and more! Research shows that dance helps maintain balance and brain health. Our Dance Circle is an ongoing class and is a member of the Folk Dance Federation of Northern California. For more information contact Barbara Duhl bduhl@hotmail.com.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45657?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
-      "id": "anc-45673",
-      "name": "Body Worship",
-      "category": "dance",
-      "location": "Harvey Milk Center For The Arts",
-      "when": "Tue · 5:00 PM - 6:30 PM",
-      "dropIn": false,
-      "cost": "$175.94",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 4,
-      "unlimited": false,
-      "start": "2027-01-12",
-      "end": "2027-03-09",
-      "instructor": "Jose Cital",
-      "desc": "Come lift your spirit and build physical confidence through movement and dance‑based exercise! This class features a 55‑minute warm‑up and cardio workout designed to strengthen your core, increase flexibility, and develop clean, confident technique. We’ll finish with 30 minutes of choreography inspired by an eclectic blend of styles, from Jazz and Contemporary to Voguing and Hip‑Hop. The goal is simple: leave every class feeling empowered, sassy, and full of self‑love. Join us and groove it out!",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45673?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45406",
@@ -6195,7 +6269,26 @@
       "desc": "Enjoy ballroom dancing in a friendly and relaxed atmosphere no partner needed! This pre-registered program is guided by an instructor who coordinates the class, while volunteers provide the music. No formal instruction is included.",
       "lat": 37.729511,
       "lng": -122.409705,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45580?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/ballroom-dance/45580?locale=en-US"
+    },
+    {
+      "id": "anc-45924",
+      "name": "Carnaval Afro/Brazilian Dance",
+      "category": "dance",
+      "location": "Palega Rec Center",
+      "when": "Sat · Noon - 2:00 PM",
+      "dropIn": true,
+      "cost": "Free",
+      "ages": "5 yrs +",
+      "minAge": 5,
+      "spots": null,
+      "unlimited": true,
+      "start": "2027-01-09",
+      "end": "2027-03-13",
+      "desc": "This class is designed for everyone to experience an intense wave of joy as they connect with Afro-Brazilian culture. This class is perfect for beginners and all levels of dance experience.",
+      "lat": 37.729511,
+      "lng": -122.409705,
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/carnaval-afro-brazilian-dance/45924?locale=en-US"
     },
     {
       "id": "anc-45584",
@@ -6215,7 +6308,27 @@
       "desc": "Rooted in traditional art forms, Chinese Classical Dance incorporates influences from folk dance and martial arts. It highlights breath, fluidity, elegance, and the controlled expression of power.",
       "lat": 37.729511,
       "lng": -122.409705,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45584?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/chinese-classical-dance/45584?locale=en-US"
+    },
+    {
+      "id": "anc-45586",
+      "name": "Line Dancing",
+      "category": "dance",
+      "location": "Palega Rec Center",
+      "when": "Tue & Sat · 10:00 AM - Noon",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-05",
+      "end": "2027-03-13",
+      "instructor": "Lisa Zhen Xu",
+      "desc": "Dance, dance, dance! Join this class to explore a variety of traditional dance styles in a fun, social, and active setting.",
+      "lat": 37.729511,
+      "lng": -122.409705,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45586?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45587",
@@ -6258,26 +6371,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45588?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45586",
-      "name": "Line Dancing",
-      "category": "dance",
-      "location": "Palega Rec Center",
-      "when": "Tue & Sat · 10:00 AM - Noon",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-05",
-      "end": "2027-03-13",
-      "instructor": "Lisa Zhen Xu",
-      "desc": "Dance, dance, dance! Join this class to explore a variety of traditional dance styles in a fun, social, and active setting.",
-      "lat": 37.729511,
-      "lng": -122.409705,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45586?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45589",
       "name": "Line Dancing",
       "category": "dance",
@@ -6298,6 +6391,26 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45589?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
+      "id": "anc-45389",
+      "name": "Argentine Tango - Beginning",
+      "category": "dance",
+      "location": "Richmond Rec Center",
+      "when": "Wed · 11:00 AM - 1:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "55 yrs +",
+      "minAge": 55,
+      "spots": 1,
+      "unlimited": false,
+      "start": "2027-01-06",
+      "end": "2027-03-10",
+      "instructor": "Ivan Shvarts",
+      "desc": "Join this low impact tango class which welcomes all levels of dancers. Detailed instruction and partner participation. This class will incorporate a variety of styles that developed in different regions and eras.",
+      "lat": 37.785067,
+      "lng": -122.478108,
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/argentine-tango---beginning/45389?locale=en-US"
+    },
+    {
       "id": "anc-45395",
       "name": "Chinese Cultural Dance - Intermediate",
       "category": "dance",
@@ -6315,7 +6428,7 @@
       "desc": "A variety of dances will be taught, including Chinese Classical dance, Chinese folk dance and group dance. Come and enjoy the music while dancing.",
       "lat": 37.785067,
       "lng": -122.478108,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45395?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/chinese-cultural-dance---intermediate/45395?locale=en-US"
     },
     {
       "id": "anc-45396",
@@ -6335,7 +6448,7 @@
       "desc": "A variety of dances will be taught, including Chinese Classical dance, Chinese folk dance and group dance. Come and enjoy the music while dancing.",
       "lat": 37.785067,
       "lng": -122.478108,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45396?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/chinese-cultural-dance---intermediate/45396?locale=en-US"
     },
     {
       "id": "anc-45404",
@@ -6356,26 +6469,6 @@
       "lat": 37.785067,
       "lng": -122.478108,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45404?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
-      "id": "anc-45389",
-      "name": "Argentine Tango - Beginning",
-      "category": "dance",
-      "location": "Richmond Rec Center",
-      "when": "Wed · 11:00 AM - 1:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "55 yrs +",
-      "minAge": 55,
-      "spots": 1,
-      "unlimited": false,
-      "start": "2027-01-06",
-      "end": "2027-03-10",
-      "instructor": "Ivan Shvarts",
-      "desc": "Join this low impact tango class which welcomes all levels of dancers. Detailed instruction and partner participation. This class will incorporate a variety of styles that developed in different regions and eras.",
-      "lat": 37.785067,
-      "lng": -122.478108,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45389?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45424",
@@ -6435,7 +6528,7 @@
       "desc": "Learn the fundamentals for Chinese folk dance including native traditional Chinese dance and international folk dances. Lessons will focus on learning basic steps while improving balance and strength. Please wear comfortable shoes and clothing.",
       "lat": 37.756153,
       "lng": -122.486841,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45397?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/chinese-folk-dancing/45397?locale=en-US"
     },
     {
       "id": "anc-45407",
@@ -7313,26 +7406,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45624?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45538",
-      "name": "Yoga - Hatha Traditional",
-      "category": "fitness",
-      "location": "Palega Rec Center",
-      "when": "Thu · 6:30 PM - 7:30 PM",
-      "dropIn": false,
-      "cost": "$134.05",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 8,
-      "unlimited": false,
-      "start": "2027-01-07",
-      "end": "2027-02-25",
-      "instructor": "Juliet Martine",
-      "desc": "There is much more in Hatha yoga practice than poses. In this series, we still explore practices aimed to improve our physical well-being through asanas (poses); we also introduce practices that include pranayama (breath expansion) techniques, and finally we experience the benefits of simple meditation techniques. The intention is awareness at a physical, mental and emotional level on as well as off the mat.",
-      "lat": 37.729511,
-      "lng": -122.409705,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45538?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45537",
       "name": "Yoga - Hatha Traditional",
       "category": "fitness",
@@ -7351,6 +7424,26 @@
       "lat": 37.729511,
       "lng": -122.409705,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45537?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45538",
+      "name": "Yoga - Hatha Traditional",
+      "category": "fitness",
+      "location": "Palega Rec Center",
+      "when": "Thu · 6:30 PM - 7:30 PM",
+      "dropIn": false,
+      "cost": "$134.05",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 8,
+      "unlimited": false,
+      "start": "2027-01-07",
+      "end": "2027-02-25",
+      "instructor": "Juliet Martine",
+      "desc": "There is much more in Hatha yoga practice than poses. In this series, we still explore practices aimed to improve our physical well-being through asanas (poses); we also introduce practices that include pranayama (breath expansion) techniques, and finally we experience the benefits of simple meditation techniques. The intention is awareness at a physical, mental and emotional level on as well as off the mat.",
+      "lat": 37.729511,
+      "lng": -122.409705,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45538?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45524",
@@ -7653,6 +7746,26 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45526?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
+      "id": "anc-45541",
+      "name": "Yoga - Vinyasa",
+      "category": "fitness",
+      "location": "Upper Noe Rec Center",
+      "when": "Tue · 6:30 PM - 7:30 PM",
+      "dropIn": false,
+      "cost": "$134.05",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 13,
+      "unlimited": false,
+      "start": "2027-01-05",
+      "end": "2027-02-23",
+      "instructor": "Elizabeth Zamboldi",
+      "desc": "Vinyasa is dynamic way of linking breath to movement, and sequencing is often built around sun salutations. The class is approachable and non-competitive, and students are encouraged to find their own rhythm and pace. In the class you will build heat, endurance, flexibility, strength and concentration. Classes are for all levels.",
+      "lat": 37.742464,
+      "lng": -122.42748,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45541?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
       "id": "anc-45543",
       "name": "Yoga - Vinyasa",
       "category": "fitness",
@@ -7673,26 +7786,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45543?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45541",
-      "name": "Yoga - Vinyasa",
-      "category": "fitness",
-      "location": "Upper Noe Rec Center",
-      "when": "Tue · 6:30 PM - 7:30 PM",
-      "dropIn": false,
-      "cost": "$134.05",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 14,
-      "unlimited": false,
-      "start": "2027-01-05",
-      "end": "2027-02-23",
-      "instructor": "Elizabeth Zamboldi",
-      "desc": "Vinyasa is dynamic way of linking breath to movement, and sequencing is often built around sun salutations. The class is approachable and non-competitive, and students are encouraged to find their own rhythm and pace. In the class you will build heat, endurance, flexibility, strength and concentration. Classes are for all levels.",
-      "lat": 37.742464,
-      "lng": -122.42748,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45541?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45428",
       "name": "Zoom Physical Conditioning for Active Seniors",
       "category": "fitness",
@@ -7702,7 +7795,7 @@
       "cost": "Free",
       "ages": "55 yrs +",
       "minAge": 55,
-      "spots": 138,
+      "spots": 137,
       "unlimited": false,
       "start": "2027-01-04",
       "end": "2027-03-08",
@@ -7832,6 +7925,24 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45304?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
+      "id": "anc-45708",
+      "name": "Ukulele - Beginner",
+      "category": "music",
+      "location": "Harvey Milk Center For The Arts",
+      "when": "Fri · 2:30 PM - 3:30 PM",
+      "dropIn": false,
+      "cost": "$131.96",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-15",
+      "end": "2027-03-12",
+      "instructor": "Kevin Mullane",
+      "desc": "Have fun learning to play the ukulele. We will start by learning how to press, pick and strum. As the session progresses, we will move on to easy chords, scales, and rhythms that we can use to play some of our favorite songs in different musical styles. Ukuleles can be borrowed for the class during class time, but it is recommended that students bring their own so they may practice at home between classes.",
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45708?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
       "id": "anc-45709",
       "name": "Ukulele - Beginner",
       "category": "music",
@@ -7849,24 +7960,6 @@
       "instructor": "Kevin Mullane",
       "desc": "Have fun learning to play the ukulele. We will start by learning how to press, pick and strum. As the session progresses, we will move on to easy chords, scales, and rhythms that we can use to play some of our favorite songs in different musical styles. Ukuleles can be borrowed for the class during class time, but it is recommended that students bring their own so they may practice at home between classes.",
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45709?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
-      "id": "anc-45708",
-      "name": "Ukulele - Beginner",
-      "category": "music",
-      "location": "Harvey Milk Center For The Arts",
-      "when": "Fri · 2:30 PM - 3:30 PM",
-      "dropIn": false,
-      "cost": "$131.96",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-15",
-      "end": "2027-03-12",
-      "instructor": "Kevin Mullane",
-      "desc": "Have fun learning to play the ukulele. We will start by learning how to press, pick and strum. As the session progresses, we will move on to easy chords, scales, and rhythms that we can use to play some of our favorite songs in different musical styles. Ukuleles can be borrowed for the class during class time, but it is recommended that students bring their own so they may practice at home between classes.",
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45708?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45710",
@@ -7934,7 +8027,7 @@
       "ages": "Age at least 8 yrs but less than 12 yrs",
       "minAge": 8,
       "maxAge": 11,
-      "spots": 5,
+      "spots": 3,
       "unlimited": false,
       "start": "2027-01-12",
       "end": "2027-03-09",
@@ -8017,7 +8110,7 @@
       "desc": "Join the fun as we sing popular songs that we know, love, and grew up with. We'll sing songs from movies and musicals as well as songs written by The Beatles, Carpenters, John Denver, Frank Sinatra and many others. You don't need a great singing voice, you just need to love music! This class is held every 1st, 3rd and 5th Thursday of the month.",
       "lat": 37.785067,
       "lng": -122.478108,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45391?onlineSiteId=0&from_original_cui=true&locale=en-US"
+      "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/baby-boomer-sing-a-long/45391?locale=en-US"
     },
     {
       "id": "anc-45688",
@@ -9631,26 +9724,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45164?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45235",
-      "name": "Jr. Warriors Basketball  - Gene Friend - 4th Grade",
-      "category": "sports",
-      "location": "Gene Friend Recreation Center",
-      "when": "",
-      "dropIn": false,
-      "cost": "$128.82",
-      "ages": "Age at least 9 yrs but less than 11 yrs",
-      "minAge": 9,
-      "maxAge": 10,
-      "spots": 7,
-      "unlimited": false,
-      "start": "2027-01-05",
-      "end": "2027-02-23",
-      "desc": "Welcome to our 26th Annual SFRPD All-City Jr. Warriors Youth Basketball League in San Francisco! Our Jr. Warriors League depends on the generosity of volunteers to provide an opportunity for our youth (Kindergarten - 8th Grade) to learn the game of basketball in a recreational, supportive, and safe environment. Each team will have league games (6 or more) and weekly practices. Jr. Warriors League games will be played on Thursdays, Fridays, or Saturdays at different Recreation Centers depending on grade level. If you are interested in becoming a coach/assistant coach, referee, or scorekeeper, you do not need to have a high level of experience in basketball. Our league offers an annual coaching clinic and experienced coaches who are more than happy to provide advice.",
-      "lat": 37.77881,
-      "lng": -122.406382,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45235?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45234",
       "name": "Jr. Warriors Basketball  - Gene Friend - 5th/6th Grade",
       "category": "sports",
@@ -9669,6 +9742,26 @@
       "lat": 37.77881,
       "lng": -122.406382,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45234?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45235",
+      "name": "Jr. Warriors Basketball  - Gene Friend - 4th Grade",
+      "category": "sports",
+      "location": "Gene Friend Recreation Center",
+      "when": "",
+      "dropIn": false,
+      "cost": "$128.82",
+      "ages": "Age at least 9 yrs but less than 11 yrs",
+      "minAge": 9,
+      "maxAge": 10,
+      "spots": 7,
+      "unlimited": false,
+      "start": "2027-01-05",
+      "end": "2027-02-23",
+      "desc": "Welcome to our 26th Annual SFRPD All-City Jr. Warriors Youth Basketball League in San Francisco! Our Jr. Warriors League depends on the generosity of volunteers to provide an opportunity for our youth (Kindergarten - 8th Grade) to learn the game of basketball in a recreational, supportive, and safe environment. Each team will have league games (6 or more) and weekly practices. Jr. Warriors League games will be played on Thursdays, Fridays, or Saturdays at different Recreation Centers depending on grade level. If you are interested in becoming a coach/assistant coach, referee, or scorekeeper, you do not need to have a high level of experience in basketball. Our league offers an annual coaching clinic and experienced coaches who are more than happy to provide advice.",
+      "lat": 37.77881,
+      "lng": -122.406382,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45235?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-46021",
@@ -10259,26 +10352,6 @@
       "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/tang-soo-doo-house---beginning/44261?locale=en-US"
     },
     {
-      "id": "anc-44260",
-      "name": "Tang Soo Doo House - All Skill Levels",
-      "category": "sports",
-      "location": "Joseph Lee Rec Center",
-      "when": "",
-      "dropIn": false,
-      "cost": "$71.22",
-      "ages": "5 yrs +",
-      "minAge": 5,
-      "spots": 2,
-      "unlimited": false,
-      "start": "2026-09-05",
-      "end": "2026-12-26",
-      "instructor": "Donald Williams",
-      "desc": "This course is open to students of all skill levels, from complete beginners to experienced practitioners. Instruction emphasizes the development of strong fundamentals, proper technique, and overall physical fitness through structured training. Students will build confidence, learn practical self-defense skills, and have opportunities to advance at their own pace in a supportive and disciplined environment.",
-      "lat": 37.734818,
-      "lng": -122.389629,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/44260?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45131",
       "name": "Jr. Warriors Basketball  - Joe Lee - 1st Grade",
       "category": "sports",
@@ -10739,48 +10812,6 @@
       "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/access-to-health-fitness/45377?locale=en-US"
     },
     {
-      "id": "anc-44613",
-      "name": "Basketball - MRC Rebels 11U",
-      "category": "sports",
-      "location": "Mission Rec Center",
-      "when": "",
-      "dropIn": false,
-      "cost": "$583.67",
-      "ages": "Age at least 9 yrs but less than 12 yrs",
-      "minAge": 9,
-      "maxAge": 11,
-      "spots": 3,
-      "unlimited": false,
-      "start": "2026-09-09",
-      "end": "2027-02-12",
-      "instructor": "Chibuzo Emeka",
-      "desc": "The MRC REBELS Girls AAU basketball program offers both intermediate and high level skill development. We teach and reinforce proper basketball fundamentals. Those include; footwork, shooting, passing, rebounding, ball-handling, and defense. Teams play in weekend tournaments. Contact Chibuzo.emeka@sfgov.org for more information.",
-      "lat": 37.759249,
-      "lng": -122.422588,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/44613?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
-      "id": "anc-44616",
-      "name": "Basketball - MRC Rebels 14U",
-      "category": "sports",
-      "location": "Mission Rec Center",
-      "when": "",
-      "dropIn": false,
-      "cost": "$583.67",
-      "ages": "Age at least 12 yrs but less than 15 yrs",
-      "minAge": 12,
-      "maxAge": 14,
-      "spots": 5,
-      "unlimited": false,
-      "start": "2026-09-08",
-      "end": "2027-02-11",
-      "instructor": "Chibuzo Emeka",
-      "desc": "The MRC REBELS Girls AAU basketball program offers both intermediate and high level skill development. We teach and reinforce proper basketball fundamentals. Those include; footwork, shooting, passing, rebounding, ball-handling, and defense. Teams play in weekend tournaments. Contact Chibuzo.emeka@sfgov.org for more information.",
-      "lat": 37.759249,
-      "lng": -122.422588,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/44616?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-44614",
       "name": "Basketball - MRC Rebels 12U",
       "category": "sports",
@@ -10821,6 +10852,48 @@
       "lat": 37.759249,
       "lng": -122.422588,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/44615?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-44613",
+      "name": "Basketball - MRC Rebels 11U",
+      "category": "sports",
+      "location": "Mission Rec Center",
+      "when": "",
+      "dropIn": false,
+      "cost": "$583.67",
+      "ages": "Age at least 9 yrs but less than 12 yrs",
+      "minAge": 9,
+      "maxAge": 11,
+      "spots": 3,
+      "unlimited": false,
+      "start": "2026-09-09",
+      "end": "2027-02-12",
+      "instructor": "Chibuzo Emeka",
+      "desc": "The MRC REBELS Girls AAU basketball program offers both intermediate and high level skill development. We teach and reinforce proper basketball fundamentals. Those include; footwork, shooting, passing, rebounding, ball-handling, and defense. Teams play in weekend tournaments. Contact Chibuzo.emeka@sfgov.org for more information.",
+      "lat": 37.759249,
+      "lng": -122.422588,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/44613?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-44616",
+      "name": "Basketball - MRC Rebels 14U",
+      "category": "sports",
+      "location": "Mission Rec Center",
+      "when": "",
+      "dropIn": false,
+      "cost": "$583.67",
+      "ages": "Age at least 12 yrs but less than 15 yrs",
+      "minAge": 12,
+      "maxAge": 14,
+      "spots": 5,
+      "unlimited": false,
+      "start": "2026-09-08",
+      "end": "2027-02-11",
+      "instructor": "Chibuzo Emeka",
+      "desc": "The MRC REBELS Girls AAU basketball program offers both intermediate and high level skill development. We teach and reinforce proper basketball fundamentals. Those include; footwork, shooting, passing, rebounding, ball-handling, and defense. Teams play in weekend tournaments. Contact Chibuzo.emeka@sfgov.org for more information.",
+      "lat": 37.759249,
+      "lng": -122.422588,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/44616?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45140",
@@ -10965,26 +11038,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45573?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45574",
-      "name": "Tennis - Women's Intermediate",
-      "category": "sports",
-      "location": "Moscone Rec Center",
-      "when": "Tue · 6:00 PM - 7:00 PM",
-      "dropIn": false,
-      "cost": "$251.35",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-05",
-      "end": "2027-03-09",
-      "instructor": "Lou Maunupau",
-      "desc": "The Maunupau Method/Learning & Fun Tennis System (LAFTS) curriculum uses a progressive learning module to teach entry level students to play tennis with proper technique. Students can expect to learn grips, swing flight paths, stances, the art of the rally, shoulders being perpendicular to the net, and match play. This is not a beginner's class.",
-      "lat": 37.802237,
-      "lng": -122.432875,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45574?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45575",
       "name": "Tennis - Women's Intermediate",
       "category": "sports",
@@ -11003,6 +11056,26 @@
       "lat": 37.802237,
       "lng": -122.432875,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45575?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45574",
+      "name": "Tennis - Women's Intermediate",
+      "category": "sports",
+      "location": "Moscone Rec Center",
+      "when": "Tue · 6:00 PM - 7:00 PM",
+      "dropIn": false,
+      "cost": "$251.35",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-05",
+      "end": "2027-03-09",
+      "instructor": "Lou Maunupau",
+      "desc": "The Maunupau Method/Learning & Fun Tennis System (LAFTS) curriculum uses a progressive learning module to teach entry level students to play tennis with proper technique. Students can expect to learn grips, swing flight paths, stances, the art of the rally, shoulders being perpendicular to the net, and match play. This is not a beginner's class.",
+      "lat": 37.802237,
+      "lng": -122.432875,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45574?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45592",
@@ -11701,26 +11774,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46018?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-46020",
-      "name": "Jujitsu",
-      "category": "sports",
-      "location": "St. Mary'S Rec Center",
-      "when": "Tue · 6:30 PM - 7:30 PM",
-      "dropIn": false,
-      "cost": "$125.67",
-      "ages": "8 yrs +",
-      "minAge": 8,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-05",
-      "end": "2027-03-09",
-      "instructor": "Jodie Kwan",
-      "desc": "Traditional jujitsu taught by experienced senseis.",
-      "lat": 37.734277,
-      "lng": -122.420859,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46020?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-46019",
       "name": "All Ages Martial Arts Sampler - Beginning",
       "category": "sports",
@@ -11739,6 +11792,26 @@
       "lat": 37.734277,
       "lng": -122.420859,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46019?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-46020",
+      "name": "Jujitsu",
+      "category": "sports",
+      "location": "St. Mary'S Rec Center",
+      "when": "Tue · 6:30 PM - 7:30 PM",
+      "dropIn": false,
+      "cost": "$125.67",
+      "ages": "8 yrs +",
+      "minAge": 8,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-05",
+      "end": "2027-03-09",
+      "instructor": "Jodie Kwan",
+      "desc": "Traditional jujitsu taught by experienced senseis.",
+      "lat": 37.734277,
+      "lng": -122.420859,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/46020?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45136",
@@ -11881,26 +11954,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45371?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45561",
-      "name": "Tennis - Intermediate Doubles Clinic",
-      "category": "sports",
-      "location": "Sunset Rec Center",
-      "when": "Wed · Noon - 1:00 PM",
-      "dropIn": false,
-      "cost": "$251.35",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 1,
-      "unlimited": false,
-      "start": "2027-01-06",
-      "end": "2027-03-10",
-      "instructor": "David Hong",
-      "desc": "This course will be taught by former University of San Francisco tennis team standout David Hong. This class will teach players how to rally, be familiar with doubles formats, keep score, and be able to play a match with United States Tennis Association rules and regulations. Coach Hong will work on advanced tournament style drills and match play. This is not a beginners tennis course and is for the intermediate player.",
-      "lat": 37.756153,
-      "lng": -122.486841,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45561?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45560",
       "name": "Tennis - High Performance (Juniors)",
       "category": "sports",
@@ -11923,6 +11976,26 @@
       "lat": 37.756153,
       "lng": -122.486841,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45560?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45561",
+      "name": "Tennis - Intermediate Doubles Clinic",
+      "category": "sports",
+      "location": "Sunset Rec Center",
+      "when": "Wed · Noon - 1:00 PM",
+      "dropIn": false,
+      "cost": "$251.35",
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 1,
+      "unlimited": false,
+      "start": "2027-01-06",
+      "end": "2027-03-10",
+      "instructor": "David Hong",
+      "desc": "This course will be taught by former University of San Francisco tennis team standout David Hong. This class will teach players how to rally, be familiar with doubles formats, keep score, and be able to play a match with United States Tennis Association rules and regulations. Coach Hong will work on advanced tournament style drills and match play. This is not a beginners tennis course and is for the intermediate player.",
+      "lat": 37.756153,
+      "lng": -122.486841,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45561?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45566",
@@ -11987,27 +12060,6 @@
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45569?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
-      "id": "anc-45571",
-      "name": "Tennis - Jr. Tennis Team Intermediate",
-      "category": "sports",
-      "location": "Sunset Rec Center",
-      "when": "Sat · Noon - 1:00 PM",
-      "dropIn": false,
-      "cost": "$219.93",
-      "ages": "Age at least 11 yrs but less than 16 yrs",
-      "minAge": 11,
-      "maxAge": 15,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2027-01-09",
-      "end": "2027-03-13",
-      "instructor": "David Hong",
-      "desc": "This course will be taught by former University of San Francisco tennis team standout David Hong. This class will teach players how to rally, be familiar with doubles formats, keep score, and be able to play a match with United States Tennis Association rules and regulations. Coach Hong will work on advanced tournament style drills and match play. This is not a beginners tennis course and is for the intermediate player.",
-      "lat": 37.756153,
-      "lng": -122.486841,
-      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45571?onlineSiteId=0&from_original_cui=true&locale=en-US"
-    },
-    {
       "id": "anc-45570",
       "name": "Tennis - Jr. Tennis Team Advanced",
       "category": "sports",
@@ -12027,6 +12079,27 @@
       "lat": 37.756153,
       "lng": -122.486841,
       "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45570?onlineSiteId=0&from_original_cui=true&locale=en-US"
+    },
+    {
+      "id": "anc-45571",
+      "name": "Tennis - Jr. Tennis Team Intermediate",
+      "category": "sports",
+      "location": "Sunset Rec Center",
+      "when": "Sat · Noon - 1:00 PM",
+      "dropIn": false,
+      "cost": "$219.93",
+      "ages": "Age at least 11 yrs but less than 16 yrs",
+      "minAge": 11,
+      "maxAge": 15,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2027-01-09",
+      "end": "2027-03-13",
+      "instructor": "David Hong",
+      "desc": "This course will be taught by former University of San Francisco tennis team standout David Hong. This class will teach players how to rally, be familiar with doubles formats, keep score, and be able to play a match with United States Tennis Association rules and regulations. Coach Hong will work on advanced tournament style drills and match play. This is not a beginners tennis course and is for the intermediate player.",
+      "lat": 37.756153,
+      "lng": -122.486841,
+      "url": "https://anc.apm.activecommunities.com/sfrecpark/activity/search/detail/45571?onlineSiteId=0&from_original_cui=true&locale=en-US"
     },
     {
       "id": "anc-45572",
@@ -13355,5 +13428,5 @@
       "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/tennis-learning-center-after-school---youngblood-coleman/43614?locale=en-US"
     }
   ],
-  "fetchedAt": "2026-12-26T21:14:16.735Z"
+  "fetchedAt": "2026-12-27T03:19:42.052Z"
 }
