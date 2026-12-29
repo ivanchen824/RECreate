@@ -9572,13 +9572,9 @@
       "season": "Year-round (recreation center members)",
       "seasonal": false,
       "programs": [
-        "lap",
-        "family",
         "senior",
-        "other",
         "lessons",
-        "youth",
-        "exercise"
+        "other"
       ],
       "fees": {
         "effective": "2026-01-01",
@@ -9631,23 +9627,7 @@
         }
       ],
       "sessions": [
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 570
-          },
-          {
-            "kind": "family",
-            "start": 585,
-            "end": 705
-          },
-          {
-            "kind": "family",
-            "start": 720,
-            "end": 930
-          }
-        ],
+        [],
         [
           {
             "kind": "senior",
@@ -9655,27 +9635,19 @@
             "end": 570
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class A Monday - PS 16",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class B Monday - PS 72",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class C Monday - PS 16",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 810,
-            "end": 960
+            "end": 765
           },
           {
             "kind": "lessons",
@@ -9686,52 +9658,29 @@
             "kind": "lessons",
             "start": 1020,
             "end": 1110
-          },
-          {
-            "kind": "lap",
-            "start": 1140,
-            "end": 1200
           }
         ],
         [
           {
-            "kind": "lap",
-            "start": 480,
-            "end": 600
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class A Tuesday - PS 12x314",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class B Tuesday - PS 72",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class C Tuesday -",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 810,
-            "end": 1020
+            "end": 765
           },
           {
             "kind": "other",
             "label": "St. Mary's: Swim Prep",
             "start": 1020,
             "end": 1110
-          },
-          {
-            "kind": "family",
-            "start": 1140,
-            "end": 1200
           }
         ],
         [
@@ -9741,140 +9690,45 @@
             "end": 570
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class A Wednesday - PS 16",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class B Wednesday - PS 72",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class C Wednesday - PS 16",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 810,
-            "end": 1020
+            "end": 765
           },
           {
             "kind": "lessons",
             "start": 1020,
             "end": 1110
-          },
-          {
-            "kind": "lap",
-            "start": 1140,
-            "end": 1200
           }
         ],
         [
           {
-            "kind": "lap",
-            "start": 480,
-            "end": 600
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
           },
           {
             "kind": "lessons",
-            "start": 510,
-            "end": 570
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class A Thursday - PS 41",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class B Thursday - PS 72",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class C Thursday - PS 65x",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "youth",
-            "start": 930,
-            "end": 1020
-          },
-          {
-            "kind": "family",
-            "start": 1035,
-            "end": 1125
-          },
-          {
-            "kind": "lap",
-            "start": 1140,
-            "end": 1200
+            "end": 765
           }
         ],
+        [],
         [
-          {
-            "kind": "family",
-            "start": 480,
-            "end": 600
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class A Friday - PS 41",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class B Friday - PS 41",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. Mary's Class C Friday - PS 65x",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 870,
-            "end": 960
-          },
-          {
-            "kind": "exercise",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "family",
-            "start": 1050,
-            "end": 1200
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 540
-          },
-          {
-            "kind": "family",
-            "start": 555,
-            "end": 630
-          },
           {
             "kind": "lessons",
             "start": 630,
@@ -9899,11 +9753,6 @@
             "kind": "lessons",
             "start": 840,
             "end": 930
-          },
-          {
-            "kind": "youth",
-            "start": 960,
-            "end": 1170
           }
         ]
       ]
@@ -9920,7 +9769,7 @@
       "desc": "Intermediate pool · 75' x 30' x 8'",
       "season": "No pool sessions currently published",
       "seasonal": false,
-      "notice": "Brownsville Recreation Center is open with limited access due to construction. The Golden Age side of the building is open, while the main side of the building is closed. There will be no access to the indoor pool and gymnasium at this time.",
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. Brownsville Recreation Center is open with limited access due to construction. The Golden Age side of the building is open, while the main side of the building is closed. There will be no access to the indoor pool and gymnasium at this time.",
       "programs": [],
       "fees": {
         "effective": "2026-01-01",
@@ -10068,15 +9917,15 @@
       "desc": "Intermediate pool · 75' x 42' x 9'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
-      "notice": "Beginning Thursday, October 22 through Monday, November 2, 2026 the gymnasium at St. John’s Recreation Center will be closed for voting preparation and Early Voting.",
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
-        "family",
-        "youth",
         "senior",
-        "other",
         "lessons",
-        "exercise"
+        "youth",
+        "exercise",
+        "other",
+        "family"
       ],
       "fees": {
         "effective": "2026-01-01",
@@ -10129,33 +9978,7 @@
         }
       ],
       "sessions": [
-        [
-          {
-            "kind": "lap",
-            "start": 495,
-            "end": 585
-          },
-          {
-            "kind": "family",
-            "start": 600,
-            "end": 675
-          },
-          {
-            "kind": "family",
-            "start": 690,
-            "end": 795
-          },
-          {
-            "kind": "youth",
-            "start": 810,
-            "end": 870
-          },
-          {
-            "kind": "lap",
-            "start": 885,
-            "end": 975
-          }
-        ],
+        [],
         [
           {
             "kind": "lap",
@@ -10165,25 +9988,22 @@
           {
             "kind": "senior",
             "start": 510,
-            "end": 570
+            "end": 555
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class A Monday - PS 282",
+            "kind": "senior",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class B Monday - PS 372K",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class C Monday - PS 282",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "lap",
@@ -10225,25 +10045,22 @@
           {
             "kind": "senior",
             "start": 510,
-            "end": 570
+            "end": 555
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class A Tuesday - PS 5",
+            "kind": "senior",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class B Tuesday - PS 372K",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class C Tuesday - PS 282",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "lap",
@@ -10269,7 +10086,7 @@
           {
             "kind": "lap",
             "start": 1185,
-            "end": 1290
+            "end": 1260
           }
         ],
         [
@@ -10281,25 +10098,22 @@
           {
             "kind": "senior",
             "start": 510,
-            "end": 570
+            "end": 555
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class A Wednesday - The Bedford Village School",
+            "kind": "senior",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class B Wednesday - PS 114",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class C Wednesday - PS 270",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "youth",
@@ -10334,27 +10148,19 @@
             "end": 495
           },
           {
-            "kind": "lessons",
-            "start": 510,
-            "end": 570
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class A Thursday - PS 308",
+            "kind": "senior",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class B Thursday - PS 114",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class C Thursday - PS 282",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "lap",
@@ -10365,88 +10171,9 @@
             "kind": "youth",
             "start": 900,
             "end": 1005
-          },
-          {
-            "kind": "family",
-            "start": 1020,
-            "end": 1095
-          },
-          {
-            "kind": "exercise",
-            "start": 1110,
-            "end": 1155
-          },
-          {
-            "kind": "family",
-            "start": 1170,
-            "end": 1215
-          },
-          {
-            "kind": "lap",
-            "start": 1230,
-            "end": 1290
           }
         ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 495
-          },
-          {
-            "kind": "lessons",
-            "start": 510,
-            "end": 570
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class A Friday - Brooklyn Charter School",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class B Friday - PS 372K",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at St. John's Class C Friday - PS 16",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 795,
-            "end": 825
-          },
-          {
-            "kind": "youth",
-            "start": 900,
-            "end": 945
-          },
-          {
-            "kind": "exercise",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "family",
-            "start": 1035,
-            "end": 1110
-          },
-          {
-            "kind": "family",
-            "start": 1125,
-            "end": 1170
-          },
-          {
-            "kind": "lap",
-            "start": 1185,
-            "end": 1290
-          }
-        ],
+        [],
         [
           {
             "kind": "lessons",
@@ -10457,6 +10184,11 @@
             "kind": "lessons",
             "start": 630,
             "end": 690
+          },
+          {
+            "kind": "lessons",
+            "start": 690,
+            "end": 750
           },
           {
             "kind": "lessons",
@@ -10503,11 +10235,10 @@
       "desc": "Intermediate pool · 66' x 26' x 8'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
-        "other",
-        "exercise",
-        "lessons",
         "lap",
+        "lessons",
         "youth"
       ],
       "fees": {
@@ -10564,27 +10295,24 @@
         [],
         [
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class A Monday - PS 19",
-            "start": 600,
-            "end": 660
+            "kind": "lap",
+            "start": 420,
+            "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class B Monday - PS 19",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class C Monday - P 12X 045",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
-            "kind": "exercise",
-            "start": 780,
-            "end": 840
+            "kind": "lap",
+            "start": 870,
+            "end": 945
           },
           {
             "kind": "lessons",
@@ -10594,7 +10322,29 @@
           {
             "kind": "lessons",
             "start": 1020,
-            "end": 1110
+            "end": 1140
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 585
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "lap",
+            "start": 870,
+            "end": 945
           },
           {
             "kind": "lap",
@@ -10604,57 +10354,29 @@
         ],
         [
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class A Tuesday - PS 20 (Clinton Hill School)",
-            "start": 600,
-            "end": 660
+            "kind": "lap",
+            "start": 420,
+            "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class B Tuesday - PS 138",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class C Tuesday - PS 12x 045",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "exercise",
-            "start": 780,
-            "end": 840
+            "end": 765
           },
           {
             "kind": "lap",
-            "start": 1020,
-            "end": 1140
-          }
-        ],
-        [
-          {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class A Wednesday - PS 1",
-            "start": 600,
-            "end": 660
+            "start": 870,
+            "end": 945
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class B Wednesday - PS 161",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class C Wednesday - PS 46",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "exercise",
-            "start": 780,
-            "end": 840
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
           },
           {
             "kind": "youth",
@@ -10663,90 +10385,38 @@
           },
           {
             "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          }
-        ],
-        [
-          {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class A Thursday - PS 20 (Clinton Hill School)",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class B Thursday - PS 20 (Clinical Hill School)",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class C Thursday - p 12X 045",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "lessons",
-            "start": 780,
-            "end": 840
-          },
-          {
-            "kind": "lap",
             "start": 1020,
             "end": 1140
           }
         ],
         [
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class A Friday - PS 19",
-            "start": 600,
-            "end": 660
+            "kind": "lap",
+            "start": 420,
+            "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class B Friday - PS 19",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Asser Levy Class C Friday - PS 188",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "exercise",
-            "start": 780,
-            "end": 840
-          },
-          {
-            "kind": "exercise",
-            "start": 960,
-            "end": 1020
+            "end": 765
           },
           {
             "kind": "lap",
-            "start": 1020,
-            "end": 1140
+            "start": 870,
+            "end": 945
           }
         ],
+        [],
         [
           {
             "kind": "lessons",
             "start": 510,
             "end": 600
-          },
-          {
-            "kind": "lap",
-            "start": 540,
-            "end": 660
           },
           {
             "kind": "lessons",
@@ -10767,6 +10437,11 @@
             "kind": "lessons",
             "start": 750,
             "end": 810
+          },
+          {
+            "kind": "lap",
+            "start": 870,
+            "end": 930
           }
         ]
       ]
@@ -10783,7 +10458,7 @@
       "desc": "Intermediate pool · 75' x 43' x 10'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
-      "notice": "The elevator will be temporarily out of service on October 20, 2026, for monthly maintenance. Please call the center for more details on exact timing. Beginning Thursday, October 22 through Monday, November 2, 2026, the gymnasium at Chelsea Recreation Center will be closed for voting preparation and Early Voting.",
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
         "family",
@@ -10864,24 +10539,11 @@
           {
             "kind": "lap",
             "start": 420,
-            "end": 585
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Monday - P 12x 045",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class B Monday - P12x 045",
+            "kind": "family",
             "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class C Monday - P12x 045",
-            "start": 720,
             "end": 780
           },
           {
@@ -10914,29 +10576,21 @@
           {
             "kind": "lap",
             "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Tuesday - P 12x 045",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class B Tuesday - PS 129",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class C Tuesday - P 12x 045",
-            "start": 720,
-            "end": 780
+            "end": 645
           },
           {
             "kind": "family",
+            "start": 660,
+            "end": 780
+          },
+          {
+            "kind": "exercise",
             "start": 795,
+            "end": 855
+          },
+          {
+            "kind": "family",
+            "start": 870,
             "end": 945
           },
           {
@@ -10949,109 +10603,11 @@
           {
             "kind": "lap",
             "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Wednesday - P 12x 045",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class B Wednesday - PS 94K",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class C Wednesday - P 12x 045",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "exercise",
-            "start": 795,
-            "end": 855
-          },
-          {
-            "kind": "lessons",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Thursday - P 12x 045",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class B Thursday - PS 94K",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class C Thursday - P 12x 045",
-            "start": 720,
-            "end": 780
+            "end": 645
           },
           {
             "kind": "family",
-            "start": 795,
-            "end": 945
-          },
-          {
-            "kind": "lap",
-            "start": 960,
-            "end": 1140
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Friday - P 12x 045",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class B Friday - PS 129",
             "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class C Friday - P 12x 045",
-            "start": 720,
             "end": 780
           },
           {
@@ -11060,22 +10616,55 @@
             "end": 855
           },
           {
-            "kind": "exercise",
+            "kind": "lessons",
             "start": 870,
             "end": 930
           },
           {
-            "kind": "exercise",
+            "kind": "lessons",
             "start": 960,
             "end": 1020
           },
           {
-            "kind": "lap",
-            "start": 1035,
-            "end": 1140
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1110
+          },
+          {
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1110
           }
         ],
         [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 645
+          },
+          {
+            "kind": "family",
+            "start": 660,
+            "end": 780
+          },
+          {
+            "kind": "exercise",
+            "start": 795,
+            "end": 855
+          },
+          {
+            "kind": "family",
+            "start": 870,
+            "end": 945
+          }
+        ],
+        [],
+        [
+          {
+            "kind": "lessons",
+            "start": 480,
+            "end": 570
+          },
           {
             "kind": "lessons",
             "start": 480,
@@ -11110,11 +10699,6 @@
             "kind": "lessons",
             "start": 960,
             "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
           }
         ]
       ]
@@ -11205,12 +10789,12 @@
       "desc": "Intermediate pool · 60' x 35' x 8'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
-        "other",
+        "lessons",
         "exercise",
-        "family",
-        "lessons"
+        "family"
       ],
       "fees": {
         "effective": "2026-01-01",
@@ -11268,30 +10852,27 @@
           {
             "kind": "lap",
             "start": 420,
-            "end": 585
+            "end": 630
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class A Monday - P12x 045",
-            "start": 600,
-            "end": 660
+            "kind": "lap",
+            "start": 420,
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class B Monday - PS 138M@30",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class C Monday - P12x 045",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "exercise",
             "start": 780,
-            "end": 825
+            "end": 840
           },
           {
             "kind": "family",
@@ -11308,113 +10889,20 @@
           {
             "kind": "lap",
             "start": 420,
-            "end": 585
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class A Tuesday - PS 85",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class B Tuesday - PS 138",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class C Tuesday - PS 12x 045",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "exercise",
-            "start": 780,
-            "end": 825
-          },
-          {
-            "kind": "family",
-            "start": 855,
-            "end": 945
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class A Wednesday - PS 85",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class B Wednesday - PS 138",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class C Wednesday - PS 92",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "exercise",
-            "start": 780,
-            "end": 825
-          },
-          {
-            "kind": "family",
-            "start": 855,
-            "end": 1005
-          },
-          {
-            "kind": "lap",
-            "start": 1020,
-            "end": 1140
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class A Thursday - P12x 045",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class B Thursday - PS 140",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class C Thursday - P12x 045",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "lessons",
             "start": 780,
             "end": 840
           },
@@ -11438,28 +10926,57 @@
           {
             "kind": "lap",
             "start": 420,
-            "end": 585
+            "end": 630
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class A Friday - Thurgood Marshall",
-            "start": 600,
-            "end": 660
+            "kind": "lap",
+            "start": 420,
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class B Friday - PS 140",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class C Friday - PS 140",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "exercise",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "family",
+            "start": 855,
+            "end": 1005
+          },
+          {
+            "kind": "lap",
+            "start": 1020,
+            "end": 1140
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "lessons",
             "start": 780,
             "end": 825
           },
@@ -11469,16 +10986,12 @@
             "end": 945
           },
           {
-            "kind": "exercise",
+            "kind": "lessons",
             "start": 960,
             "end": 1020
-          },
-          {
-            "kind": "lap",
-            "start": 1035,
-            "end": 1140
           }
         ],
+        [],
         [
           {
             "kind": "lessons",
@@ -11599,6 +11112,7 @@
       "desc": "Intermediate pool · 54' x 50' x 12'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
         "family",
@@ -11741,48 +11255,12 @@
             "end": 870
           },
           {
-            "kind": "lessons",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 705
-          },
-          {
             "kind": "family",
-            "start": 720,
-            "end": 870
-          },
-          {
-            "kind": "exercise",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "exercise",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lap",
-            "start": 1020,
-            "end": 1140
+            "start": 900,
+            "end": 1005
           }
         ],
+        [],
         [
           {
             "kind": "lessons",
@@ -11835,14 +11313,13 @@
       "desc": "Intermediate pool · 75' x 30' x 9'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
-      "notice": "Beginning Thursday, October 22 through Monday, November 2, 2026, the gymnasium at Roy Wilkins Recreation Center will be closed for voting preparation and Early Voting.",
+      "notice": "Due to unforeseen circumstances the pool at Roy Wilkins Recreation Center will be closed on Sunday, December 27, 2026. We expect the pool to reopen on Monday, December 28. We apologize for this inconvenience. Beginning on Tuesday, December 22, 2026 the gymnasium at Roy Wilkins Recreation Center will be temporarily closed for repairs to the gymnasium floor. The project is expected to take six weeks to complete. In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
         "family",
-        "other",
-        "senior",
         "lessons",
-        "exercise",
+        "senior",
+        "other",
         "youth"
       ],
       "fees": {
@@ -11908,11 +11385,6 @@
             "end": 840
           },
           {
-            "kind": "family",
-            "start": 840,
-            "end": 945
-          },
-          {
             "kind": "lap",
             "start": 960,
             "end": 1050
@@ -11925,22 +11397,19 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Monday - PS 118Q",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Monday - PS 176",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Monday - Goldie Maple Academy 27Q333",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "family",
@@ -11953,6 +11422,11 @@
             "end": 930
           },
           {
+            "kind": "family",
+            "start": 930,
+            "end": 1005
+          },
+          {
             "kind": "lap",
             "start": 1020,
             "end": 1290
@@ -11960,27 +11434,29 @@
         ],
         [
           {
+            "kind": "lap",
+            "start": 420,
+            "end": 495
+          },
+          {
             "kind": "senior",
             "start": 510,
             "end": 570
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Tuesday - PS 118Q",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Tuesday - PS 104",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Tuesday - Goldie Maple Academy 27Q333",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "other",
@@ -12011,22 +11487,19 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Wednesday - PS 118Q",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Wednesday - PS 104",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Wednesday - PS 354Q",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "lessons",
@@ -12040,7 +11513,7 @@
           },
           {
             "kind": "family",
-            "start": 1020,
+            "start": 930,
             "end": 1110
           },
           {
@@ -12051,89 +11524,32 @@
         ],
         [
           {
-            "kind": "lessons",
-            "start": 510,
-            "end": 570
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Thursday - PS 147Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Thursday - PS 104",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Thursday - PS 176",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          },
-          {
-            "kind": "lessons",
-            "start": 1140,
-            "end": 1200
-          }
-        ],
-        [
-          {
             "kind": "lap",
             "start": 420,
-            "end": 585
+            "end": 495
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Friday - PS 147Q",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Friday - PS 104",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Friday - Goldie Maple Academy 27Q333",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
-            "kind": "lessons",
-            "start": 840,
-            "end": 900
-          },
-          {
-            "kind": "lessons",
-            "start": 915,
-            "end": 960
-          },
-          {
-            "kind": "exercise",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1035,
-            "end": 1095
-          },
-          {
-            "kind": "lap",
-            "start": 1110,
-            "end": 1290
+            "kind": "family",
+            "start": 795,
+            "end": 1005
           }
         ],
+        [],
         [
           {
             "kind": "lap",
@@ -12149,6 +11565,11 @@
             "kind": "lessons",
             "start": 630,
             "end": 690
+          },
+          {
+            "kind": "lessons",
+            "start": 690,
+            "end": 750
           },
           {
             "kind": "lessons",
@@ -12190,12 +11611,13 @@
       "desc": "Olympic pool · 164' x 82' x 7.5'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. Tide Gate Bridge Construction Due to construction on the Tide Gate Bridge, located on Meridian Road within Flushing Meadows Corona Park, vehicular traffic will not be allowed to cross the bridge in either direction. Please follow posted detour signs around Meridian Road and plan for additional travel time. Pedestrian traffic will still be permitted to cross the bridge.",
       "programs": [
         "lap",
         "family",
+        "lessons",
         "exercise",
-        "other",
-        "lessons"
+        "other"
       ],
       "fees": {
         "effective": "2026-01-01",
@@ -12272,27 +11694,34 @@
             "end": 1290
           },
           {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
             "kind": "exercise",
             "start": 600,
             "end": 660
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class A Monday - PS 24Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class B Monday - PS 81",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class C Monday - PS 124",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
+          },
+          {
+            "kind": "lessons",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
+            "start": 780,
+            "end": 840
           },
           {
             "kind": "lessons",
@@ -12303,6 +11732,21 @@
             "kind": "family",
             "start": 840,
             "end": 1290
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
           },
           {
             "kind": "other",
@@ -12311,9 +11755,24 @@
             "end": 1050
           },
           {
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1080
+          },
+          {
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1080
+          },
+          {
             "kind": "exercise",
             "start": 1080,
             "end": 1140
+          },
+          {
+            "kind": "lessons",
+            "start": 1140,
+            "end": 1200
           }
         ],
         [
@@ -12328,10 +11787,14 @@
             "end": 1290
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class A Tuesday - PS 24Q",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
           },
           {
             "kind": "lessons",
@@ -12339,19 +11802,27 @@
             "end": 720
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class B Tuesday - PS 81",
-            "start": 660,
-            "end": 720
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class C Tuesday - PS 124",
+            "kind": "lessons",
             "start": 720,
             "end": 780
           },
           {
             "kind": "exercise",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
             "start": 780,
             "end": 840
           },
@@ -12363,6 +11834,31 @@
           {
             "kind": "lessons",
             "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1080
+          },
+          {
+            "kind": "lessons",
+            "start": 1020,
             "end": 1080
           },
           {
@@ -12375,6 +11871,11 @@
             "label": "FMAC: Learn to Dive",
             "start": 1080,
             "end": 1170
+          },
+          {
+            "kind": "lessons",
+            "start": 1140,
+            "end": 1200
           }
         ],
         [
@@ -12389,27 +11890,34 @@
             "end": 1290
           },
           {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
             "kind": "exercise",
             "start": 600,
             "end": 660
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class A Wednesday - PS 244Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class B Wednesday - PS 24Q",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class C Wednesday - PS 124",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
+          },
+          {
+            "kind": "lessons",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
+            "start": 780,
+            "end": 840
           },
           {
             "kind": "family",
@@ -12419,133 +11927,15 @@
           {
             "kind": "lessons",
             "start": 960,
-            "end": 1170
-          }
-        ],
-        [
-          {
-            "kind": "family",
-            "start": 360,
-            "end": 660
-          },
-          {
-            "kind": "lap",
-            "start": 360,
-            "end": 1290
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class A Thursday - PS 24Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "lessons",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class B Thursday - PS 24Q",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class C Thursday - PS 124",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "lessons",
-            "start": 780,
-            "end": 840
-          },
-          {
-            "kind": "lessons",
-            "start": 780,
-            "end": 840
-          },
-          {
-            "kind": "exercise",
-            "start": 780,
-            "end": 840
-          },
-          {
-            "kind": "family",
-            "start": 840,
-            "end": 1290
-          },
-          {
-            "kind": "other",
-            "label": "Little Dolphins",
-            "start": 930,
-            "end": 990
+            "end": 1020
           },
           {
             "kind": "lessons",
             "start": 960,
-            "end": 1080
+            "end": 1020
           },
           {
-            "kind": "other",
-            "label": "FMAC: Learn to Dive",
-            "start": 1080,
-            "end": 1170
-          },
-          {
-            "kind": "lap",
-            "start": 1200,
-            "end": 1260
-          }
-        ],
-        [
-          {
-            "kind": "family",
-            "start": 360,
-            "end": 600
-          },
-          {
-            "kind": "lap",
-            "start": 360,
-            "end": 1290
-          },
-          {
-            "kind": "other",
-            "label": "Little Splashers",
-            "start": 540,
-            "end": 600
-          },
-          {
-            "kind": "exercise",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class A Friday - PS 24Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class B Friday - PS 24Q",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at FMAC Class C Friday - PS 124",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 840,
-            "end": 1290
-          },
-          {
-            "kind": "exercise",
+            "kind": "lessons",
             "start": 960,
             "end": 1020
           },
@@ -12555,12 +11945,95 @@
             "end": 1170
           },
           {
-            "kind": "exercise",
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1080
+          },
+          {
+            "kind": "lessons",
             "start": 1080,
             "end": 1140
+          },
+          {
+            "kind": "lessons",
+            "start": 1140,
+            "end": 1200
           }
         ],
         [
+          {
+            "kind": "family",
+            "start": 360,
+            "end": 660
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 720
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 780
+          },
+          {
+            "kind": "exercise",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          }
+        ],
+        [],
+        [
+          {
+            "kind": "lessons",
+            "start": 540,
+            "end": 600
+          },
+          {
+            "kind": "lessons",
+            "start": 540,
+            "end": 600
+          },
+          {
+            "kind": "lessons",
+            "start": 540,
+            "end": 600
+          },
           {
             "kind": "lap",
             "start": 540,
@@ -12579,6 +12052,26 @@
           },
           {
             "kind": "lessons",
+            "start": 600,
+            "end": 660
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 660
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 660
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 720
+          },
+          {
+            "kind": "lessons",
             "start": 660,
             "end": 780
           },
@@ -12591,6 +12084,36 @@
             "kind": "lessons",
             "start": 765,
             "end": 795
+          },
+          {
+            "kind": "lessons",
+            "start": 795,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
+            "start": 795,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
+            "start": 840,
+            "end": 900
+          },
+          {
+            "kind": "lessons",
+            "start": 840,
+            "end": 900
+          },
+          {
+            "kind": "lessons",
+            "start": 840,
+            "end": 900
+          },
+          {
+            "kind": "lessons",
+            "start": 900,
+            "end": 960
           },
           {
             "kind": "other",
@@ -12618,12 +12141,12 @@
       "desc": "Intermediate pool",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
-      "notice": "Beginning Thursday, October 22 through Monday, November 2, 2026 the dance room at Shirley Chisholm Recreation Center will be closed for voting preparation and Early Voting.",
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
-        "lessons",
         "family",
         "other",
+        "lessons",
         "exercise",
         "youth"
       ],
@@ -12682,27 +12205,17 @@
           {
             "kind": "lap",
             "start": 480,
-            "end": 600
-          },
-          {
-            "kind": "lessons",
-            "start": 600,
             "end": 660
           },
           {
-            "kind": "lessons",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "lessons",
-            "start": 720,
-            "end": 780
-          },
-          {
             "kind": "family",
-            "start": 780,
-            "end": 900
+            "start": 675,
+            "end": 840
+          },
+          {
+            "kind": "lap",
+            "start": 855,
+            "end": 945
           },
           {
             "kind": "other",
@@ -12718,37 +12231,24 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class A Monday -",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class B Monday -",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class C Monday -",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "family",
             "start": 780,
             "end": 885
-          },
-          {
-            "kind": "family",
-            "start": 960,
-            "end": 1065
-          },
-          {
-            "kind": "lap",
-            "start": 1080,
-            "end": 1290
           }
         ],
         [
@@ -12758,32 +12258,30 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class A Tuesday -",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class B Tuesday -",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class C Tuesday -",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "exercise",
             "start": 780,
-            "end": 840
+            "end": 825
           },
           {
-            "kind": "family",
+            "kind": "other",
+            "label": "NYC Parks Lifeguard Qualifying Test",
             "start": 840,
-            "end": 930
+            "end": 960
           },
           {
             "kind": "lessons",
@@ -12796,13 +12294,8 @@
             "end": 1110
           },
           {
-            "kind": "exercise",
-            "start": 1125,
-            "end": 1170
-          },
-          {
             "kind": "lap",
-            "start": 1185,
+            "start": 1125,
             "end": 1290
           }
         ],
@@ -12813,22 +12306,19 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class A Wednesday -",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class B Wednesday -",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class C Wednesday -",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "family",
@@ -12839,16 +12329,6 @@
             "kind": "lessons",
             "start": 960,
             "end": 1020
-          },
-          {
-            "kind": "family",
-            "start": 1020,
-            "end": 1065
-          },
-          {
-            "kind": "lap",
-            "start": 1080,
-            "end": 1290
           }
         ],
         [
@@ -12858,110 +12338,42 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class A Thursday -",
+            "kind": "lessons",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class B Thursday -",
+            "kind": "lessons",
             "start": 660,
-            "end": 720
+            "end": 705
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class C Thursday -",
+            "kind": "lessons",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "exercise",
             "start": 780,
-            "end": 840
-          },
-          {
-            "kind": "other",
-            "label": "Synchronized Swimming",
-            "start": 840,
-            "end": 930
+            "end": 825
           },
           {
             "kind": "lessons",
             "start": 960,
             "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          },
-          {
-            "kind": "exercise",
-            "start": 1125,
-            "end": 1170
-          },
-          {
-            "kind": "lap",
-            "start": 1185,
-            "end": 1290
           }
         ],
-        [
-          {
-            "kind": "lap",
-            "start": 390,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class A Friday -",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class B Friday -",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class C Friday -",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 780,
-            "end": 885
-          },
-          {
-            "kind": "family",
-            "start": 960,
-            "end": 1065
-          },
-          {
-            "kind": "exercise",
-            "start": 1080,
-            "end": 1140
-          },
-          {
-            "kind": "family",
-            "start": 1140,
-            "end": 1290
-          }
-        ],
+        [],
         [
           {
             "kind": "lap",
             "start": 480,
-            "end": 600
+            "end": 585
           },
           {
             "kind": "lessons",
             "start": 600,
-            "end": 690
+            "end": 675
           },
           {
             "kind": "lessons",
@@ -12990,8 +12402,8 @@
   "season": {
     "open": true,
     "label": "Open daily through Labor Day (9/7)",
-    "checked": "2026-10-20",
+    "checked": "2026-12-29",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-10-20T04:19:10.471Z"
+  "fetchedAt": "2026-12-29T00:02:53.535Z"
 }
